@@ -1,0 +1,718 @@
+{
+  "label": {
+    "en": "Crosshair & scope",
+    "zh": "准星与瞄准镜"
+  },
+  "desc": {
+    "en": "Adjust crosshair geometry and colors with a live preview.",
+    "zh": "实时预览准星的形状、尺寸和颜色。"
+  },
+  "heading": "Crosshair",
+  "sections": {
+    "appearance": {
+      "label": {
+        "en": "Appearance",
+        "zh": "外观"
+      },
+      "exportGroup": true
+    },
+    "crosshair-color": {
+      "label": {
+        "en": "Crosshair color",
+        "zh": "准星颜色"
+      },
+      "exportGroup": true,
+      "rgb": "color"
+    },
+    "outline-color": {
+      "label": {
+        "en": "Outline color",
+        "zh": "描边颜色"
+      },
+      "exportGroup": true,
+      "rgb": "outlineColor"
+    },
+    "dynamic-spread": {
+      "label": {
+        "en": "Dynamic spread",
+        "zh": "动态扩散"
+      },
+      "exportGroup": true
+    },
+    "sniper-scope": {
+      "label": {
+        "en": "Sniper scope",
+        "zh": "狙击镜"
+      },
+      "exportGroup": true
+    },
+    "additional-parameters": {
+      "label": {
+        "en": "Additional parameters",
+        "zh": "其他参数"
+      }
+    },
+    "grenade-crosshair": {
+      "label": {
+        "en": "Grenade crosshair",
+        "zh": "投掷物准星"
+      },
+      "exportGroup": true
+    }
+  },
+  "colorPresets": [
+    {
+      "hex": "#FF0000",
+      "en": "Red",
+      "zh": "红色"
+    },
+    {
+      "hex": "#00FF00",
+      "en": "Green",
+      "zh": "绿色"
+    },
+    {
+      "hex": "#FFFF00",
+      "en": "Yellow",
+      "zh": "黄色"
+    },
+    {
+      "hex": "#0000FF",
+      "en": "Blue",
+      "zh": "蓝色"
+    },
+    {
+      "hex": "#00FFFF",
+      "en": "Cyan",
+      "zh": "青色"
+    },
+    {
+      "hex": "#FFFFFF",
+      "en": "White",
+      "zh": "白色"
+    },
+    {
+      "hex": "#000000",
+      "en": "Black",
+      "zh": "黑色"
+    }
+  ],
+  "parameters": [
+    {
+      "name": "cl_crosshairstyle",
+      "label": {
+        "en": "Crosshair style",
+        "zh": "准星样式"
+      },
+      "type": "enum",
+      "defaultValue": "7",
+      "section": "appearance",
+      "core": true,
+      "preview": "style",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Dynamic cross",
+            "zh": "动态十字"
+          },
+          "visual": {
+            "dynamic": true
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Dynamic circle",
+            "zh": "动态圆形"
+          },
+          "visual": {
+            "shape": "circle",
+            "dynamic": true
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Legacy dynamic cross",
+            "zh": "经典动态十字"
+          },
+          "visual": {
+            "dynamic": true,
+            "split": true
+          }
+        },
+        {
+          "value": "3",
+          "label": {
+            "en": "Static circle",
+            "zh": "静态圆形"
+          },
+          "visual": {
+            "shape": "circle"
+          }
+        },
+        {
+          "value": "4",
+          "label": {
+            "en": "Static cross",
+            "zh": "静态十字"
+          },
+          "visual": {}
+        },
+        {
+          "value": "5",
+          "label": {
+            "en": "Static cross with shot feedback",
+            "zh": "带射击反馈的静态十字"
+          },
+          "visual": {
+            "shotFeedback": true
+          }
+        },
+        {
+          "value": "6",
+          "label": {
+            "en": "Dot only",
+            "zh": "仅中心点"
+          },
+          "visual": {
+            "shape": "dot"
+          }
+        },
+        {
+          "value": "7",
+          "label": {
+            "en": "Dynamic quad",
+            "zh": "动态四边形"
+          },
+          "visual": {
+            "shape": "quad",
+            "dynamic": true
+          }
+        },
+        {
+          "value": "8",
+          "label": {
+            "en": "Static square",
+            "zh": "静态方形"
+          },
+          "visual": {
+            "shape": "square"
+          }
+        },
+        {
+          "value": "9",
+          "label": {
+            "en": "Static quad",
+            "zh": "静态四边形"
+          },
+          "visual": {
+            "shape": "quad",
+            "margin": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_crosshair_length",
+      "label": {
+        "en": "Bar length",
+        "zh": "准星长度"
+      },
+      "type": "range",
+      "defaultValue": "8",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "appearance",
+      "core": true,
+      "preview": "length",
+      "suggested": true
+    },
+    {
+      "name": "cl_crosshair_thickness",
+      "label": {
+        "en": "Bar thickness",
+        "zh": "准星粗细"
+      },
+      "type": "range",
+      "defaultValue": "2",
+      "min": 0,
+      "max": 32,
+      "step": 1,
+      "section": "appearance",
+      "core": true,
+      "preview": "thickness"
+    },
+    {
+      "name": "cl_crosshair_gap",
+      "label": {
+        "en": "Gap",
+        "zh": "准星间距"
+      },
+      "type": "range",
+      "defaultValue": "4",
+      "min": -3840,
+      "max": 3840,
+      "step": 1,
+      "section": "appearance",
+      "core": true,
+      "preview": "gap"
+    },
+    {
+      "name": "cl_crosshairdot",
+      "label": {
+        "en": "Center dot",
+        "zh": "中心点"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "appearance",
+      "core": true,
+      "preview": "dot"
+    },
+    {
+      "name": "cl_crosshair_t",
+      "label": {
+        "en": "T-style crosshair",
+        "zh": "T 型准星"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "appearance",
+      "core": true,
+      "preview": "hideTop"
+    },
+    {
+      "name": "cl_crosshair_recoil",
+      "label": {
+        "en": "Follow recoil",
+        "zh": "跟随后坐力"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "appearance",
+      "core": true,
+      "preview": "followRecoil"
+    },
+    {
+      "name": "cl_crosshair_drawoutline",
+      "label": {
+        "en": "Outline",
+        "zh": "描边"
+      },
+      "type": "enum",
+      "defaultValue": "1",
+      "section": "appearance",
+      "core": true,
+      "preview": "outline",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "None",
+            "zh": "无"
+          },
+          "visual": {
+            "width": 0
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Full",
+            "zh": "完整"
+          },
+          "visual": {
+            "width": 2
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Half",
+            "zh": "半描边"
+          },
+          "visual": {
+            "width": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_crosshaircolor_r",
+      "label": {
+        "en": "Red",
+        "zh": "红色"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "crosshair-color",
+      "core": true,
+      "preview": "color.r"
+    },
+    {
+      "name": "cl_crosshairoutline_r",
+      "label": {
+        "en": "Red",
+        "zh": "红色"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "outline-color",
+      "preview": "outlineColor.r"
+    },
+    {
+      "name": "cl_crosshaircolor_g",
+      "label": {
+        "en": "Green",
+        "zh": "绿色"
+      },
+      "type": "range",
+      "defaultValue": "255",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "crosshair-color",
+      "core": true,
+      "preview": "color.g"
+    },
+    {
+      "name": "cl_crosshairoutline_g",
+      "label": {
+        "en": "Green",
+        "zh": "绿色"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "outline-color",
+      "preview": "outlineColor.g"
+    },
+    {
+      "name": "cl_crosshaircolor_b",
+      "label": {
+        "en": "Blue",
+        "zh": "蓝色"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "crosshair-color",
+      "core": true,
+      "preview": "color.b"
+    },
+    {
+      "name": "cl_crosshairoutline_b",
+      "label": {
+        "en": "Blue",
+        "zh": "蓝色"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "outline-color",
+      "preview": "outlineColor.b"
+    },
+    {
+      "name": "cl_crosshaircolor_a",
+      "label": {
+        "en": "Opacity",
+        "zh": "透明度"
+      },
+      "type": "range",
+      "defaultValue": "255",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "crosshair-color",
+      "core": true,
+      "preview": "color.a"
+    },
+    {
+      "name": "cl_crosshairoutline_a",
+      "label": {
+        "en": "Opacity",
+        "zh": "透明度"
+      },
+      "type": "range",
+      "defaultValue": "255",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "outline-color",
+      "preview": "outlineColor.a"
+    },
+    {
+      "name": "cl_crosshair_dynamic_spread_limit",
+      "label": {
+        "en": "Spread limit",
+        "zh": "扩散距离上限"
+      },
+      "type": "range",
+      "defaultValue": "255",
+      "min": 0,
+      "max": 255,
+      "step": 1,
+      "section": "dynamic-spread",
+      "preview": "spreadLimit"
+    },
+    {
+      "name": "cl_crosshair_dynamic_splitdist",
+      "label": {
+        "en": "Split distance",
+        "zh": "分离距离"
+      },
+      "type": "range",
+      "defaultValue": "3",
+      "min": 0,
+      "max": 127,
+      "step": 1,
+      "section": "dynamic-spread",
+      "preview": "splitDistance"
+    },
+    {
+      "name": "cl_crosshair_dynamic_maxdist_splitratio",
+      "label": {
+        "en": "Outer bar length share",
+        "zh": "外侧准星线长度占比"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "section": "dynamic-spread",
+      "preview": "splitRatio"
+    },
+    {
+      "name": "cl_crosshair_dynamic_splitalpha_innermod",
+      "label": {
+        "en": "Inner bar opacity multiplier",
+        "zh": "内侧准星线透明度系数"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "section": "dynamic-spread",
+      "preview": "innerAlpha"
+    },
+    {
+      "name": "cl_crosshair_dynamic_splitalpha_outermod",
+      "label": {
+        "en": "Outer bar opacity multiplier",
+        "zh": "外侧准星线透明度系数"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.3,
+      "max": 1,
+      "step": 0.01,
+      "section": "dynamic-spread",
+      "preview": "outerAlpha"
+    },
+    {
+      "name": "cl_crosshair_sniper_width",
+      "label": {
+        "en": "Sniper scope line width",
+        "zh": "狙击镜线宽"
+      },
+      "type": "number",
+      "defaultValue": "1",
+      "section": "sniper-scope"
+    },
+    {
+      "name": "cl_sniper_show_inaccuracy",
+      "label": {
+        "en": "Show scope inaccuracy",
+        "zh": "显示狙击镜精度偏差"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "sniper-scope"
+    },
+    {
+      "name": "cl_sniper_delay_unscope",
+      "label": {
+        "en": "Delay leaving the scope",
+        "zh": "延迟退出瞄准镜"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "sniper-scope"
+    },
+    {
+      "name": "cl_ironsight_usecrosshaircolor",
+      "label": {
+        "en": "Use crosshair color for scope dot",
+        "zh": "瞄准镜中心点使用准星颜色"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "sniper-scope"
+    },
+    {
+      "name": "cl_ironsight_dot_scale",
+      "label": {
+        "en": "Scope dot size",
+        "zh": "瞄准镜中心点大小"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.1,
+      "max": 2,
+      "step": 0.01,
+      "section": "sniper-scope"
+    },
+    {
+      "name": "cl_crosshair_friendly_warning",
+      "label": {
+        "en": "Friendly aim warning",
+        "zh": "友军瞄准提示"
+      },
+      "type": "boolean",
+      "defaultValue": "1",
+      "section": "additional-parameters"
+    },
+    {
+      "name": "cl_grenadecrosshair_keepusercrosshair",
+      "label": {
+        "en": "Keep regular crosshair while throwing",
+        "zh": "投掷时保留普通准星"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshair_flash",
+      "label": {
+        "en": "Flashbang",
+        "zh": "闪光弹"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshairdelay_flash",
+      "label": {
+        "en": "Flashbang delay (s)",
+        "zh": "闪光弹延迟（秒）"
+      },
+      "type": "range",
+      "defaultValue": "2",
+      "min": 0,
+      "max": 5,
+      "step": 0.01,
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshair_explosive",
+      "label": {
+        "en": "HE grenade",
+        "zh": "高爆手雷"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshairdelay_explosive",
+      "label": {
+        "en": "HE grenade delay (s)",
+        "zh": "高爆手雷延迟（秒）"
+      },
+      "type": "range",
+      "defaultValue": "2",
+      "min": 0,
+      "max": 5,
+      "step": 0.01,
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshair_fire",
+      "label": {
+        "en": "Incendiary / Molotov",
+        "zh": "燃烧弹"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshairdelay_fire",
+      "label": {
+        "en": "Incendiary / Molotov delay (s)",
+        "zh": "燃烧弹延迟（秒）"
+      },
+      "type": "range",
+      "defaultValue": "2",
+      "min": 0,
+      "max": 5,
+      "step": 0.01,
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshair_smoke",
+      "label": {
+        "en": "Smoke grenade",
+        "zh": "烟雾弹"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshairdelay_smoke",
+      "label": {
+        "en": "Smoke grenade delay (s)",
+        "zh": "烟雾弹延迟（秒）"
+      },
+      "type": "range",
+      "defaultValue": "2",
+      "min": 0,
+      "max": 5,
+      "step": 0.01,
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshair_decoy",
+      "label": {
+        "en": "Decoy grenade",
+        "zh": "诱饵弹"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "grenade-crosshair"
+    },
+    {
+      "name": "cl_grenadecrosshairdelay_decoy",
+      "label": {
+        "en": "Decoy grenade delay (s)",
+        "zh": "诱饵弹延迟（秒）"
+      },
+      "type": "range",
+      "defaultValue": "2",
+      "min": 0,
+      "max": 5,
+      "step": 0.01,
+      "section": "grenade-crosshair"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.palette-input,
+.palette-option {
+  transition: background-color var(--motion-duration-fast) var(--motion-ease-out);
+}
+
+.palette-input {
+  transition-property: border-color;
+}
+
+.command-palette.modal {
+  transform: translateX(-50%);
+}

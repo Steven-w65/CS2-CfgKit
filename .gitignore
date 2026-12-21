@@ -1,0 +1,64 @@
+# Keep new files local unless explicitly included below.
+*
+
+# Repository and distribution
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/THIRD-PARTY-NOTICES.md
+!/README.md
+!/README.zh-CN.md
+!/docs/
+!/docs/images/
+!/docs/images/workbench-*.png
+!/docs/images/keyboard-*.png
+!/docs/images/export-*.png
+!/docs/CONFIG-SOURCES.md
+!/docs/CONVERSION-RULES.md
+!/docs/PARAMETER-CONFIG.md
+
+# Application and production build
+!/index.html
+!/package.json
+!/pnpm-lock.yaml
+!/tsconfig.json
+!/vite.config.ts
+!/src/
+!/src/**/
+!/src/**/*.ts
+!/src/**/*.tsx
+!/src/**/*.css
+!/src/**/*.json
+
+# Pinned console data, build scripts and public assets
+!/data/
+!/data/console.lock.json
+!/scripts/
+!/scripts/console-data.ts
+!/scripts/console-data-model.ts
+!/public/
+!/public/cfgkit.svg
+!/public/data/
+!/public/data/console-snapshot.json
+!/public/licenses/
+!/public/licenses/*.txt
+
+# These exclusions also apply inside allowed source directories.
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results*/
+test/
+tests/
+e2e/
+__tests__/
+__mocks__/
+__snapshots__/
+fixtures/
+*.test.*
+*.spec.*
+*.stories.*
+*.local.*
+/src/**/.*
+

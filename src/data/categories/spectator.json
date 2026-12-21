@@ -1,0 +1,258 @@
+{
+  "label": {
+    "en": "Spectator & scoreboard",
+    "zh": "观战与计分板"
+  },
+  "desc": {
+    "en": "Configure spectator behavior and scoreboard display.",
+    "zh": "设置观战行为和计分板显示。"
+  },
+  "heading": "Spectator & Demo",
+  "sections": {
+    "spectating-and-replays": {
+      "label": {
+        "en": "Spectating and replays",
+        "zh": "观战和回放"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "cl_obs_interp_enable",
+      "label": {
+        "en": "Smooth observer camera",
+        "zh": "平滑观战镜头"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "cl_obs_interp_speed",
+      "label": {
+        "en": "Camera interpolation speed",
+        "zh": "镜头插值速度"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.25,
+      "max": 2.5,
+      "step": 0.01,
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "cl_show_observer_crosshair",
+      "label": {
+        "en": "Show observed crosshair",
+        "zh": "显示观战准星"
+      },
+      "type": "enum",
+      "defaultValue": "2",
+      "section": "spectating-and-replays",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Off",
+            "zh": "关闭"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Friends and party",
+            "zh": "好友及小队"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Everyone",
+            "zh": "所有人"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_observed_bot_crosshair",
+      "label": {
+        "en": "Bot crosshair",
+        "zh": "机器人准星"
+      },
+      "type": "enum",
+      "defaultValue": "2",
+      "section": "spectating-and-replays",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Use my crosshair",
+            "zh": "使用我的准星"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Use mine when takeover is available",
+            "zh": "可接管时使用我的准星"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Default",
+            "zh": "默认"
+          }
+        }
+      ]
+    },
+    {
+      "name": "spec_show_xray",
+      "label": {
+        "en": "Spectator X-ray",
+        "zh": "观战透视"
+      },
+      "type": "boolean",
+      "defaultValue": "1",
+      "description": {
+        "en": "Availability depends on the team and game mode.",
+        "zh": "可用性取决于队伍和游戏模式。"
+      },
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "spec_usenumberkeys_nobinds",
+      "label": {
+        "en": "Select players with number keys",
+        "zh": "使用数字键选择观战玩家"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "cl_scoreboard_mouse_enable_binding",
+      "label": {
+        "en": "Scoreboard mouse action",
+        "zh": "计分板鼠标操作"
+      },
+      "type": "enum",
+      "defaultValue": "+attack2",
+      "section": "spectating-and-replays",
+      "options": [
+        {
+          "value": "+attack2",
+          "label": {
+            "en": "Secondary fire",
+            "zh": "次要开火"
+          }
+        },
+        {
+          "value": "+duck",
+          "label": {
+            "en": "Crouch",
+            "zh": "下蹲"
+          }
+        },
+        {
+          "value": "+jump",
+          "label": {
+            "en": "Jump",
+            "zh": "跳跃"
+          }
+        },
+        {
+          "value": "drop",
+          "label": {
+            "en": "Drop weapon",
+            "zh": "丢弃武器"
+          }
+        },
+        {
+          "value": "lastinv",
+          "label": {
+            "en": "Previous weapon",
+            "zh": "上一把武器"
+          }
+        },
+        {
+          "value": "radio",
+          "label": {
+            "en": "Radio",
+            "zh": "无线电"
+          }
+        },
+        {
+          "value": "+use",
+          "label": {
+            "en": "Use",
+            "zh": "使用"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_scoreboard_survivors_always_on",
+      "label": {
+        "en": "Always show survivors",
+        "zh": "始终显示存活玩家"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "spec_replay_autostart",
+      "label": {
+        "en": "Automatically start killer replay",
+        "zh": "自动播放击杀回放"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "demo_pause_at_end",
+      "label": {
+        "en": "Pause at the end of a demo",
+        "zh": "录像结束时暂停"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "spectating-and-replays"
+    },
+    {
+      "name": "demo_ui_mode",
+      "label": {
+        "en": "Demo interface",
+        "zh": "录像播放界面"
+      },
+      "type": "enum",
+      "defaultValue": "2",
+      "section": "spectating-and-replays",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Disabled",
+            "zh": "禁用"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Minimal",
+            "zh": "精简"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Full",
+            "zh": "完整"
+          }
+        }
+      ]
+    }
+  ]
+}

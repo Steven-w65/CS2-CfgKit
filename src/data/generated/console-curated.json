@@ -1,0 +1,2714 @@
+{
+  "cl_allow_animated_avatars": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Whether or not to allow animated avatars",
+    "max": null,
+    "min": null,
+    "name": "cl_allow_animated_avatars",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_autohelp": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "userinfo"
+    ],
+    "help": "Auto-help",
+    "max": null,
+    "min": null,
+    "name": "cl_autohelp",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_buywheel_donate_key": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "release"
+    ],
+    "help": "Set the key to use for donation in the buy menu. 0: Left Control; 1: Left Alt; 2: Left Shift.",
+    "max": null,
+    "min": null,
+    "name": "cl_buywheel_donate_key",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_buywheel_nonumberpurchasing": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "release"
+    ],
+    "help": "Set non-zero to prevent buy wheel from purchasing via number keys",
+    "max": null,
+    "min": null,
+    "name": "cl_buywheel_nonumberpurchasing",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_crosshair_drawoutline": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Draw a black outline around the crosshair for better visibility. 0 = No outline, 1 = Full outline, 2 = Half outline",
+    "max": 2,
+    "min": 0,
+    "name": "cl_crosshair_drawoutline",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_dynamic_maxdist_splitratio": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Style 2 only: how the bar length is divided between inner and outer bars once split. inner = cl_crosshairsize * (1 - ratio), outer = cl_crosshairsize * ratio. [0 - 1]",
+    "max": 1,
+    "min": 0,
+    "name": "cl_crosshair_dynamic_maxdist_splitratio",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_crosshair_dynamic_splitalpha_innermod": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Style 2 only: alpha multiplier for the INNER crosshair bars once they have split. [0 - 1]",
+    "max": 1,
+    "min": 0,
+    "name": "cl_crosshair_dynamic_splitalpha_innermod",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_crosshair_dynamic_splitalpha_outermod": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Style 2 only: alpha multiplier for the OUTER crosshair bars once they have split. [0.3 - 1]",
+    "max": 1,
+    "min": 0.3,
+    "name": "cl_crosshair_dynamic_splitalpha_outermod",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_crosshair_dynamic_splitdist": {
+    "default": "3",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Style 2: distance at which the crosshair bars split in two.",
+    "max": 127,
+    "min": 0,
+    "name": "cl_crosshair_dynamic_splitdist",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_dynamic_spread_limit": {
+    "default": "255",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "The additional distance the dynamic elements are allowed to spread out to from the baseline of 128 pixels.",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshair_dynamic_spread_limit",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_friendly_warning": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "0: off, 1: on",
+    "max": 1,
+    "min": 0,
+    "name": "cl_crosshair_friendly_warning",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_gap": {
+    "default": "4",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Offset added to the gap between the crosshair center and the bars.",
+    "max": 3840,
+    "min": -3840,
+    "name": "cl_crosshair_gap",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_length": {
+    "default": "8",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Length of each crosshair bar, scaled with screen resolution",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshair_length",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_recoil": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair follows the weapon's predicted recoil (aim punch)",
+    "max": null,
+    "min": null,
+    "name": "cl_crosshair_recoil",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_crosshair_sniper_width": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "If >1 sniper scope cross lines gain extra width (1 for single-pixel hairline)",
+    "max": null,
+    "min": null,
+    "name": "cl_crosshair_sniper_width",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshair_t": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "T-style crosshair: hide the top bar",
+    "max": null,
+    "min": null,
+    "name": "cl_crosshair_t",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_crosshair_thickness": {
+    "default": "2",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Thickness of the crosshair bars and circle, scaled with screen resolution (minimum 1 pixel)",
+    "max": 32,
+    "min": 0,
+    "name": "cl_crosshair_thickness",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshaircolor_a": {
+    "default": "255",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair opacity. 0 = fully transparent, 255 = fully opaque",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshaircolor_a",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshaircolor_b": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair color, blue component",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshaircolor_b",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshaircolor_g": {
+    "default": "255",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair color, green component",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshaircolor_g",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshaircolor_r": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair color, red component",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshaircolor_r",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshairdot": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Draw a dot at the center of the crosshair",
+    "max": null,
+    "min": null,
+    "name": "cl_crosshairdot",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_crosshairoutline_a": {
+    "default": "255",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair outline opacity. 0 = fully transparent, 255 = fully opaque",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshairoutline_a",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshairoutline_b": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair outline color, blue component",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshairoutline_b",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshairoutline_g": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair outline color, green component",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshairoutline_g",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshairoutline_r": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair outline color, red component",
+    "max": 255,
+    "min": 0,
+    "name": "cl_crosshairoutline_r",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_crosshairstyle": {
+    "default": "7",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Crosshair style. 0 = Dynamic Cross, 1 = Dynamic Circle, 2 = Dynamic Cross (Legacy), 3 = Static Circle, 4 = Static Cross, 5 = Static Cross (Shot Feedback), 6 = Dot Only, 7 = Dynamic Quad, 8 = Static Square, 9 = Static Quad.",
+    "max": 9,
+    "min": 0,
+    "name": "cl_crosshairstyle",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_debounce_zoom": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Whether or not to disable holding secondary fire to cycle zoom levels",
+    "max": null,
+    "min": null,
+    "name": "cl_debounce_zoom",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshair_decoy": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Is the grenade crosshair enabled",
+    "max": null,
+    "min": null,
+    "name": "cl_grenadecrosshair_decoy",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshair_explosive": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Is the grenade crosshair enabled",
+    "max": null,
+    "min": null,
+    "name": "cl_grenadecrosshair_explosive",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshair_fire": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Is the grenade crosshair enabled",
+    "max": null,
+    "min": null,
+    "name": "cl_grenadecrosshair_fire",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshair_flash": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Is the grenade crosshair enabled",
+    "max": null,
+    "min": null,
+    "name": "cl_grenadecrosshair_flash",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshair_keepusercrosshair": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Keep drawing the user's crosshair while the grenade throw crosshair is shown",
+    "max": null,
+    "min": null,
+    "name": "cl_grenadecrosshair_keepusercrosshair",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshair_smoke": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Is the grenade crosshair enabled",
+    "max": null,
+    "min": null,
+    "name": "cl_grenadecrosshair_smoke",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_grenadecrosshairdelay_decoy": {
+    "default": "2.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "How long should the pin be pulled for before showing the grenade crosshair",
+    "max": 5,
+    "min": 0,
+    "name": "cl_grenadecrosshairdelay_decoy",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_grenadecrosshairdelay_explosive": {
+    "default": "2.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "How long should the pin be pulled for before showing the grenade crosshair",
+    "max": 5,
+    "min": 0,
+    "name": "cl_grenadecrosshairdelay_explosive",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_grenadecrosshairdelay_fire": {
+    "default": "2.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "How long should the pin be pulled for before showing the grenade crosshair",
+    "max": 5,
+    "min": 0,
+    "name": "cl_grenadecrosshairdelay_fire",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_grenadecrosshairdelay_flash": {
+    "default": "2.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "How long should the pin be pulled for before showing the grenade crosshair",
+    "max": 5,
+    "min": 0,
+    "name": "cl_grenadecrosshairdelay_flash",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_grenadecrosshairdelay_smoke": {
+    "default": "2.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "How long should the pin be pulled for before showing the grenade crosshair",
+    "max": 5,
+    "min": 0,
+    "name": "cl_grenadecrosshairdelay_smoke",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_hide_avatar_images": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Hide avatar images for other players. \n\t0 - Off.\n\t1 - Block All\n\t2 - Block all but friends",
+    "max": null,
+    "min": null,
+    "name": "cl_hide_avatar_images",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_hud_color": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "0 = team color, 1 =  white, 2 = bright white, 3 = light blue, 4 = blue, 5 = purple, 6 = red, 7 = orange, 8 = yellow, 9 = green, 10 = aqua, 11 = pink, 12 = teammate color.",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_color",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_hud_radar_background_alpha": {
+    "default": "0.627000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": 1,
+    "min": 0,
+    "name": "cl_hud_radar_background_alpha",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_hud_radar_blur_background": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Blurs the radar background.",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_radar_blur_background",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_hud_radar_scale": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": 1.3,
+    "min": 0.8,
+    "name": "cl_hud_radar_scale",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_hud_telemetry_frametime_poor": {
+    "default": "100.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Frame time greater than this is considered 'poor'.",
+    "max": 100,
+    "min": 1,
+    "name": "cl_hud_telemetry_frametime_poor",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_hud_telemetry_frametime_show": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show frame time (FPS) in the HUD.  0=never, 1=only if poor, 2=always",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_frametime_show",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_hud_telemetry_net_detailed": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show breakdown network misdelivery (loss, late delivery, and peak jitter).  0=never, 1=only in poor network conditions, 2=always",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_net_detailed",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_hud_telemetry_net_misdelivery_poor": {
+    "default": "2.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Packet delivery anomaly rate (0..100) higher than this is considered 'poor'.",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_net_misdelivery_poor",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_hud_telemetry_net_misdelivery_show": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show percentage of user commands & server snapshots that are missed due to network conditions.  0=never, 1=only in poor conditions, 2=always",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_net_misdelivery_show",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_hud_telemetry_net_quality_graph_show": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show packet jitter and netframe loss/reordering in the HUD.  0=never, 1=only in poor conditions, 2=always",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_net_quality_graph_show",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_hud_telemetry_ping_poor": {
+    "default": "100.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Ping higher than this (ms) is considered 'poor'.",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_ping_poor",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_hud_telemetry_ping_show": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show ping in the HUD.  0=never, 1=only in poor conditions, 2=always",
+    "max": null,
+    "min": null,
+    "name": "cl_hud_telemetry_ping_show",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_inventory_radial_immediate_select": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "In inventory selection radials. Select weapons the moment the cursor highlights them. Otherwise, only select the selected item on exit.",
+    "max": null,
+    "min": null,
+    "name": "cl_inventory_radial_immediate_select",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_invites_only_friends": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If turned on, will ignore in-game invites from recent teammates or other non-friends",
+    "max": null,
+    "min": null,
+    "name": "cl_invites_only_friends",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_invites_only_mainmenu": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If turned on, will ignore all invites when user is playing a match",
+    "max": null,
+    "min": null,
+    "name": "cl_invites_only_mainmenu",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_ironsight_dot_scale": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Scope dot scale",
+    "max": 2,
+    "min": 0.1,
+    "name": "cl_ironsight_dot_scale",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_ironsight_usecrosshaircolor": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Should the scope dot match the user's crosshair color",
+    "max": null,
+    "min": null,
+    "name": "cl_ironsight_usecrosshaircolor",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_joystick_enabled": {
+    "default": "true",
+    "flags": [
+      "archive"
+    ],
+    "help": "Enable joystick input",
+    "max": null,
+    "min": null,
+    "name": "cl_joystick_enabled",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_mute_all_but_friends_and_party": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Only allow communication from friends and matchmaking party members. Set to 1 to apply the in non-competitive game modes. Set to 2 will apply the setting in all modes.\n",
+    "max": null,
+    "min": null,
+    "name": "cl_mute_all_but_friends_and_party",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_mute_enemy_team": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Block all communication from players on the enemy team.",
+    "max": null,
+    "min": null,
+    "name": "cl_mute_enemy_team",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_net_buffer_ticks": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Number of ticks of delay for server snapshots and user commands.  This value controls the value of cl_interp_ratio, which you should not modify directly.",
+    "max": 2,
+    "min": 0,
+    "name": "cl_net_buffer_ticks",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_obs_interp_enable": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Enables interpolation between observer targets",
+    "max": null,
+    "min": null,
+    "name": "cl_obs_interp_enable",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_obs_interp_speed": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Spectator camera interpolation speed",
+    "max": 2.5,
+    "min": 0.25,
+    "name": "cl_obs_interp_speed",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_observed_bot_crosshair": {
+    "default": "2",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Crosshair shown when observing a bot. 0 = show your crosshair, 1 = show your crosshair only when the bot can be taken over (otherwise default), 2 = always show the default crosshair",
+    "max": null,
+    "min": null,
+    "name": "cl_observed_bot_crosshair",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_prefer_lefthanded": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Left handed preference",
+    "max": null,
+    "min": null,
+    "name": "cl_prefer_lefthanded",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_always_centered": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If set to 0, the radar is maximally used. Otherwise the player is always centered, even at map extents.",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_always_centered",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_icon_scale_min": {
+    "default": "0.600000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Sets the minimum icon scale. Valid values are 0.4 to 1.25.",
+    "max": 1.25,
+    "min": 0.4,
+    "name": "cl_radar_icon_scale_min",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_radar_rotate": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "1",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_rotate",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_scale": {
+    "default": "0.700000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Sets the radar scale. Valid values are 0.25 to 1.0.",
+    "max": 1,
+    "min": 0.25,
+    "name": "cl_radar_scale",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_radar_scale_alternate": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Sets the alternate radar scale. Valid values are 0.25 to 1.0.",
+    "max": 1,
+    "min": 0.25,
+    "name": "cl_radar_scale_alternate",
+    "prefix": "cl",
+    "value_type": "Float32"
+  },
+  "cl_radar_scale_dynamic": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Toggles between a radar that scales dynamically to encompass all the detected elements on the map.",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_scale_dynamic",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_show_all_players_when_spectating": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Set all players visible on radar when spectating, regardless of whether they have been spotted.",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_show_all_players_when_spectating",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_square_always": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If set, the radar will always be square.",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_square_always",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_square_when_spectating": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If set, the radar will be square when spectating.",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_square_when_spectating",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_radar_square_with_scoreboard": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If set, the radar will toggle to square when the scoreboard is visible.",
+    "max": null,
+    "min": null,
+    "name": "cl_radar_square_with_scoreboard",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_sanitize_player_names": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Replace names of other players with something non-offensive.",
+    "max": null,
+    "min": null,
+    "name": "cl_sanitize_player_names",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_scoreboard_mouse_enable_binding": {
+    "default": "+attack2",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Name of the binding to enable mouse selection in the scoreboard",
+    "max": null,
+    "min": null,
+    "name": "cl_scoreboard_mouse_enable_binding",
+    "prefix": "cl",
+    "value_type": "String"
+  },
+  "cl_scoreboard_survivors_always_on": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "cl_scoreboard_survivors_always_on",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_show_clan_in_death_notice": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Is set, the clan name will show next to player names in the death notices.",
+    "max": null,
+    "min": null,
+    "name": "cl_show_clan_in_death_notice",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_show_observer_crosshair": {
+    "default": "2",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show the crosshair of the player being observed. 0 = off, 1 = friends and party only, 2 = everyone",
+    "max": null,
+    "min": null,
+    "name": "cl_show_observer_crosshair",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_showloadout": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Toggles display of current loadout.",
+    "max": null,
+    "min": null,
+    "name": "cl_showloadout",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_silencer_mode": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "0: cannot detach; 1: press secondary fire to detach",
+    "max": null,
+    "min": null,
+    "name": "cl_silencer_mode",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_sniper_auto_rezoom": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Auto-rezoom snipers after a shot",
+    "max": null,
+    "min": null,
+    "name": "cl_sniper_auto_rezoom",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_sniper_delay_unscope": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "cl_sniper_delay_unscope",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_sniper_show_inaccuracy": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "cl_sniper_show_inaccuracy",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_teamcounter_playercount_instead_of_avatars": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "cl_teamcounter_playercount_instead_of_avatars",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_teamid_overhead_colors_show": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Show team overhead id in teammate color",
+    "max": null,
+    "min": null,
+    "name": "cl_teamid_overhead_colors_show",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_teamid_overhead_mode": {
+    "default": "3",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Always show team id over teammates. 0 = off, 1 = pips; 2 = +name, 3 = +equipment",
+    "max": null,
+    "min": null,
+    "name": "cl_teamid_overhead_mode",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_teammate_colors_show": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "In competitive, 1 = show teammates as separate colors in the radar, scoreboard, etc., 2 = show colors and letters",
+    "max": null,
+    "min": null,
+    "name": "cl_teammate_colors_show",
+    "prefix": "cl",
+    "value_type": "Int32"
+  },
+  "cl_use_opens_buy_menu": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Pressing the +use key will open the buy menu if in a buy zone (just as if you pressed the 'buy' key).",
+    "max": null,
+    "min": null,
+    "name": "cl_use_opens_buy_menu",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "cl_weapon_selection_rarity_color": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "cl_weapon_selection_rarity_color",
+    "prefix": "cl",
+    "value_type": "Bool"
+  },
+  "con_enable": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "Allows the console to be activated.",
+    "max": null,
+    "min": null,
+    "name": "con_enable",
+    "prefix": "con",
+    "value_type": "Bool"
+  },
+  "demo_pause_at_end": {
+    "default": "true",
+    "flags": [
+      "clientdll",
+      "release"
+    ],
+    "help": "Pause demo playback when the end of the file is reached, otherwise quit to main menu.",
+    "max": null,
+    "min": null,
+    "name": "demo_pause_at_end",
+    "prefix": "demo",
+    "value_type": "Bool"
+  },
+  "demo_ui_mode": {
+    "default": "2",
+    "flags": [
+      "clientdll",
+      "release"
+    ],
+    "help": "UI mode for demo playback. 0 = disabled, 1 = minimal, 2 = full",
+    "max": null,
+    "min": null,
+    "name": "demo_ui_mode",
+    "prefix": "demo",
+    "value_type": "Int32"
+  },
+  "fps_max": {
+    "default": "120.000000",
+    "flags": [
+      "archive",
+      "release"
+    ],
+    "help": "Frame rate limiter.  0=no limit.  Does not apply to dedicated server.",
+    "max": null,
+    "min": null,
+    "name": "fps_max",
+    "prefix": "fps",
+    "value_type": "Float32"
+  },
+  "fps_max_ui": {
+    "default": "0.000000",
+    "flags": [
+      "archive"
+    ],
+    "help": "Frame rate limiter while the game UI is displayed.  0=no limit.  Does not apply to dedicated server.",
+    "max": null,
+    "min": null,
+    "name": "fps_max_ui",
+    "prefix": "fps",
+    "value_type": "Float32"
+  },
+  "gameinstructor_enable": {
+    "default": "false",
+    "flags": [
+      "clientdll",
+      "release"
+    ],
+    "help": "Display in game lessons that teach new players.",
+    "max": null,
+    "min": null,
+    "name": "gameinstructor_enable",
+    "prefix": "gameinstructor",
+    "value_type": "Bool"
+  },
+  "hud_scaling": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Scales hud elements",
+    "max": 1.1,
+    "min": 0.9,
+    "name": "hud_scaling",
+    "prefix": "hud",
+    "value_type": "Float32"
+  },
+  "hud_showtargetid": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Enables display of target names",
+    "max": null,
+    "min": null,
+    "name": "hud_showtargetid",
+    "prefix": "hud",
+    "value_type": "Bool"
+  },
+  "joy_advanced": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advanced",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_advaxisr": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advaxisr",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_advaxisu": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advaxisu",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_advaxisv": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advaxisv",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_advaxisx": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advaxisx",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_advaxisy": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advaxisy",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_advaxisz": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_advaxisz",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_axisbutton_threshold": {
+    "default": "0.300000",
+    "flags": [
+      "archive"
+    ],
+    "help": "Analog axis range before a button press is registered.",
+    "max": null,
+    "min": null,
+    "name": "joy_axisbutton_threshold",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisr_deadzone": {
+    "default": "0.150000",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisr_deadzone",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisr_relative": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisr_relative",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_axisu_deadzone": {
+    "default": "0.150000",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisu_deadzone",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisu_relative": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisu_relative",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_axisv_deadzone": {
+    "default": "0.150000",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisv_deadzone",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisv_relative": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisv_relative",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_axisx_deadzone": {
+    "default": "0.150000",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisx_deadzone",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisx_relative": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisx_relative",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_axisy_deadzone": {
+    "default": "0.150000",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisy_deadzone",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisy_relative": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisy_relative",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_axisz_deadzone": {
+    "default": "0.150000",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisz_deadzone",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_axisz_relative": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_axisz_relative",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_movement_stick": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Which stick controls movement (0 is left stick)",
+    "max": null,
+    "min": null,
+    "name": "joy_movement_stick",
+    "prefix": "joy",
+    "value_type": "Bool"
+  },
+  "joy_pitch_sensitivity": {
+    "default": "3.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_pitch_sensitivity",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joy_response_look": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_response_look",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_response_move": {
+    "default": "9",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_response_move",
+    "prefix": "joy",
+    "value_type": "Int32"
+  },
+  "joy_yaw_sensitivity": {
+    "default": "3.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "joy_yaw_sensitivity",
+    "prefix": "joy",
+    "value_type": "Float32"
+  },
+  "joystick": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "True if the joystick is enabled, false otherwise.",
+    "max": null,
+    "min": null,
+    "name": "joystick",
+    "prefix": "joystick",
+    "value_type": "Bool"
+  },
+  "m_pitch": {
+    "default": "0.022000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Mouse pitch factor.",
+    "max": null,
+    "min": null,
+    "name": "m_pitch",
+    "prefix": "m",
+    "value_type": "Float32"
+  },
+  "m_yaw": {
+    "default": "0.022000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Mouse yaw factor.",
+    "max": null,
+    "min": null,
+    "name": "m_yaw",
+    "prefix": "m",
+    "value_type": "Float32"
+  },
+  "mm_dedicated_search_maxping": {
+    "default": "150",
+    "flags": [
+      "archive"
+    ],
+    "help": "Longest preferred ping to dedicated servers for games",
+    "max": 350,
+    "min": 25,
+    "name": "mm_dedicated_search_maxping",
+    "prefix": "mm",
+    "value_type": "Int32"
+  },
+  "option_duck_method": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Input toggle control",
+    "max": null,
+    "min": null,
+    "name": "option_duck_method",
+    "prefix": "option",
+    "value_type": "Bool"
+  },
+  "option_speed_method": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Input toggle control",
+    "max": null,
+    "min": null,
+    "name": "option_speed_method",
+    "prefix": "option",
+    "value_type": "Bool"
+  },
+  "panorama_joystick_enabled": {
+    "default": "true",
+    "flags": [
+      "archive"
+    ],
+    "help": "Enable panorama joystick input",
+    "max": null,
+    "min": null,
+    "name": "panorama_joystick_enabled",
+    "prefix": "panorama",
+    "value_type": "Bool"
+  },
+  "r_drawtracers_firstperson": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Toggle visibility of first person weapon tracers",
+    "max": null,
+    "min": null,
+    "name": "r_drawtracers_firstperson",
+    "prefix": "r",
+    "value_type": "Bool"
+  },
+  "rate": {
+    "default": "80000",
+    "flags": [
+      "archive",
+      "userinfo"
+    ],
+    "help": "Min bytes/sec the host can receive data",
+    "max": null,
+    "min": null,
+    "name": "rate",
+    "prefix": "rate",
+    "value_type": "Int32"
+  },
+  "safezonex": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "The percentage of the screen width that is considered safe from overscan. Cannot result in a width less than the height.",
+    "max": 1,
+    "min": 0,
+    "name": "safezonex",
+    "prefix": "safezonex",
+    "value_type": "Float32"
+  },
+  "safezoney": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "The percentage of the screen height that is considered safe from overscan",
+    "max": 1,
+    "min": 0.8,
+    "name": "safezoney",
+    "prefix": "safezoney",
+    "value_type": "Float32"
+  },
+  "sensitivity": {
+    "default": "1.250000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Mouse sensitivity.",
+    "max": 8,
+    "min": 0.0001,
+    "name": "sensitivity",
+    "prefix": "sensitivity",
+    "value_type": "Float32"
+  },
+  "snd_deathcamera_volume": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Deathcam Timers",
+    "max": 1,
+    "min": 0,
+    "name": "snd_deathcamera_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_deathcamera_volume_armsrace": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Deathcam Timers",
+    "max": 1,
+    "min": 0,
+    "name": "snd_deathcamera_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_deathcamera_volume_casual": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Deathcam Timers",
+    "max": 1,
+    "min": 0,
+    "name": "snd_deathcamera_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_deathcamera_volume_deathmatch": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Deathcam Timers",
+    "max": 1,
+    "min": 0,
+    "name": "snd_deathcamera_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_deathcamera_volume_rush": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Deathcam Timers",
+    "max": 1,
+    "min": 0,
+    "name": "snd_deathcamera_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_gamevolume": {
+    "default": "1.000000",
+    "flags": [
+      "archive"
+    ],
+    "help": "Game volume",
+    "max": 1,
+    "min": 0,
+    "name": "snd_gamevolume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_headphone_eq": {
+    "default": "0",
+    "flags": [
+      "archive",
+      "clientcmd_can_execute",
+      "clientdll"
+    ],
+    "help": "Select Headphone EQ Preset",
+    "max": null,
+    "min": null,
+    "name": "snd_headphone_eq",
+    "prefix": "snd",
+    "value_type": "Int32"
+  },
+  "snd_mapobjective_volume": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Map Objective Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mapobjective_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mapobjective_volume_armsrace": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Map Objective Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mapobjective_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mapobjective_volume_casual": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Map Objective Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mapobjective_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mapobjective_volume_deathmatch": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Map Objective Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mapobjective_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mapobjective_volume_rush": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Map Objective Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mapobjective_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_menumap_volume": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of background sounds for maps",
+    "max": 1,
+    "min": 0,
+    "name": "snd_menumap_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_menumusic_volume": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Menu / Non-gameplay music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_menumusic_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_menumusic_volume_armsrace": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Menu / Non-gameplay music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_menumusic_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_menumusic_volume_casual": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Menu / Non-gameplay music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_menumusic_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_menumusic_volume_deathmatch": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Menu / Non-gameplay music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_menumusic_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_menumusic_volume_rush": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Menu / Non-gameplay music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_menumusic_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_musicvolume": {
+    "default": "1.000000",
+    "flags": [
+      "archive"
+    ],
+    "help": "Music volume",
+    "max": 1,
+    "min": 0,
+    "name": "snd_musicvolume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mute_losefocus": {
+    "default": "true",
+    "flags": [
+      "archive"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "snd_mute_losefocus",
+    "prefix": "snd",
+    "value_type": "Bool"
+  },
+  "snd_mute_mvp_music_live_players": {
+    "default": "false",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If set, MVP music is muted if players from both teams are still alive.",
+    "max": null,
+    "min": null,
+    "name": "snd_mute_mvp_music_live_players",
+    "prefix": "snd",
+    "value_type": "Bool"
+  },
+  "snd_mvp_volume": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of MVP Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mvp_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mvp_volume_armsrace": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of MVP Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mvp_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mvp_volume_casual": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of MVP Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mvp_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mvp_volume_deathmatch": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of MVP Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mvp_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_mvp_volume_rush": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of MVP Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_mvp_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundaction_volume": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Move Action Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundaction_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundaction_volume_armsrace": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Move Action Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundaction_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundaction_volume_casual": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Move Action Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundaction_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundaction_volume_deathmatch": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Move Action Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundaction_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundaction_volume_rush": {
+    "default": "0.006400",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Move Action Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundaction_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundend_volume": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Won/Lost Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundend_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundend_volume_armsrace": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Won/Lost Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundend_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundend_volume_casual": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Won/Lost Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundend_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundend_volume_deathmatch": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Won/Lost Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundend_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundend_volume_rush": {
+    "default": "0.160000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Won/Lost Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundend_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundstart_volume": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Round Start Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundstart_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundstart_volume_armsrace": {
+    "default": "0.022500",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Round Start Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundstart_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundstart_volume_casual": {
+    "default": "0.022500",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Round Start Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundstart_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundstart_volume_deathmatch": {
+    "default": "0.022500",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Round Start Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundstart_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_roundstart_volume_rush": {
+    "default": "0.022500",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Round Start Music",
+    "max": 1,
+    "min": 0,
+    "name": "snd_roundstart_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_spatialize_lerp": {
+    "default": "0.000000",
+    "flags": [
+      "archive",
+      "release"
+    ],
+    "help": "",
+    "max": null,
+    "min": null,
+    "name": "snd_spatialize_lerp",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_tensecondwarning_volume": {
+    "default": "0.040000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Volume of Ten Second Warnings",
+    "max": 1,
+    "min": 0,
+    "name": "snd_tensecondwarning_volume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_tensecondwarning_volume_armsrace": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Arms Race volume of Ten Second Warnings",
+    "max": 1,
+    "min": 0,
+    "name": "snd_tensecondwarning_volume_armsrace",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_tensecondwarning_volume_casual": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Casual volume of Ten Second Warnings",
+    "max": 1,
+    "min": 0,
+    "name": "snd_tensecondwarning_volume_casual",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_tensecondwarning_volume_deathmatch": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Deathmatch volume of Ten Second Warnings",
+    "max": 1,
+    "min": 0,
+    "name": "snd_tensecondwarning_volume_deathmatch",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_tensecondwarning_volume_rush": {
+    "default": "0.010000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "Rush volume of Ten Second Warnings",
+    "max": 1,
+    "min": 0,
+    "name": "snd_tensecondwarning_volume_rush",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "snd_voipvolume": {
+    "default": "1.000000",
+    "flags": [
+      "archive"
+    ],
+    "help": "Voice volume",
+    "max": 2,
+    "min": 0,
+    "name": "snd_voipvolume",
+    "prefix": "snd",
+    "value_type": "Float32"
+  },
+  "spec_replay_autostart": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "Auto-start Killer Replay when available",
+    "max": null,
+    "min": null,
+    "name": "spec_replay_autostart",
+    "prefix": "spec",
+    "value_type": "Bool"
+  },
+  "spec_show_xray": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll",
+      "release"
+    ],
+    "help": "If set to 1, you can see player outlines and name IDs through walls - who you can see depends on your team and mode",
+    "max": null,
+    "min": null,
+    "name": "spec_show_xray",
+    "prefix": "spec",
+    "value_type": "Int32"
+  },
+  "spec_usenumberkeys_nobinds": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "If set to 1, map voting and spectator view use the raw number keys instead of the weapon binds (slot1, slot2, etc).",
+    "max": null,
+    "min": null,
+    "name": "spec_usenumberkeys_nobinds",
+    "prefix": "spec",
+    "value_type": "Bool"
+  },
+  "viewmodel_fov": {
+    "default": "60.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "Viewmodel FOV",
+    "max": 68,
+    "min": 60,
+    "name": "viewmodel_fov",
+    "prefix": "viewmodel",
+    "value_type": "Float32"
+  },
+  "viewmodel_offset_x": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "viewmodel_offset_x",
+    "max": 2.5,
+    "min": -2,
+    "name": "viewmodel_offset_x",
+    "prefix": "viewmodel",
+    "value_type": "Float32"
+  },
+  "viewmodel_offset_y": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "viewmodel_offset_y",
+    "max": 2,
+    "min": -2,
+    "name": "viewmodel_offset_y",
+    "prefix": "viewmodel",
+    "value_type": "Float32"
+  },
+  "viewmodel_offset_z": {
+    "default": "-1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user",
+      "userinfo"
+    ],
+    "help": "viewmodel_offset_z",
+    "max": 2,
+    "min": -2,
+    "name": "viewmodel_offset_z",
+    "prefix": "viewmodel",
+    "value_type": "Float32"
+  },
+  "viewmodel_presetpos": {
+    "default": "1",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "1:\"Desktop\", 2:\"Classic\" ",
+    "max": null,
+    "min": null,
+    "name": "viewmodel_presetpos",
+    "prefix": "viewmodel",
+    "value_type": "Int32"
+  },
+  "voice_always_sample_mic": {
+    "default": "false",
+    "flags": [
+      "archive"
+    ],
+    "help": "When enabled, open the voip audio input stream when the application launches.",
+    "max": null,
+    "min": null,
+    "name": "voice_always_sample_mic",
+    "prefix": "voice",
+    "value_type": "Bool"
+  },
+  "voice_modenable": {
+    "default": "true",
+    "flags": [
+      "archive",
+      "clientcmd_can_execute",
+      "clientdll",
+      "release"
+    ],
+    "help": "Enable/disable voice in this mod.",
+    "max": null,
+    "min": null,
+    "name": "voice_modenable",
+    "prefix": "voice",
+    "value_type": "Bool"
+  },
+  "voice_threshold": {
+    "default": "-120.000000",
+    "flags": [
+      "archive",
+      "clientdll"
+    ],
+    "help": "decibel threshold for how loud the talker's input signal is before we think they are talking.",
+    "max": null,
+    "min": null,
+    "name": "voice_threshold",
+    "prefix": "voice",
+    "value_type": "Float32"
+  },
+  "volume": {
+    "default": "1.000000",
+    "flags": [
+      "archive"
+    ],
+    "help": "Sound volume",
+    "max": 1,
+    "min": 0,
+    "name": "volume",
+    "prefix": "volume",
+    "value_type": "Float32"
+  },
+  "zoom_sensitivity_ratio": {
+    "default": "1.000000",
+    "flags": [
+      "archive",
+      "clientdll",
+      "per_user"
+    ],
+    "help": "Additional mouse sensitivity scale factor applied when FOV is zoomed in.",
+    "max": 3,
+    "min": 0.01,
+    "name": "zoom_sensitivity_ratio",
+    "prefix": "zoom",
+    "value_type": "Float32"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "deprecatedVcfgFields": [
+    "cl_crosshairsize",
+    "cl_crosshairgap",
+    "cl_crosshairthickness",
+    "cl_crosshairalpha",
+    "cl_crosshaircolor",
+    "cl_crosshairusealpha",
+    "cl_crosshair_outlinethickness"
+  ]
+}

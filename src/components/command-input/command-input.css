@@ -1,0 +1,240 @@
+.command-field-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 13px;
+  min-width: 0;
+}
+.command-field-label {
+  min-width: 0;
+  max-height: 100%;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.command-body .command-field-heading {
+  flex: none;
+  height: 40px;
+}
+.command-editor[data-compact-viewport] .command-field-heading {
+  height: clamp(26px, var(--editor-height) - 242px, 40px);
+}
+.suggestion-toggle {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  padding-inline: 5px;
+  gap: 6px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 400;
+  white-space: nowrap;
+  border-radius: 5px;
+  cursor: pointer;
+  --focus-ring-offset: calc(-1 * var(--focus-ring-width));
+}
+.suggestion-toggle:enabled:hover {
+  color: var(--foreground);
+  background: var(--hover);
+}
+.suggestion-toggle[aria-pressed='true'] {
+  color: var(--foreground);
+  background: var(--active);
+}
+.suggestion-toggle:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+@media (max-width: 520px), (pointer: coarse) {
+  .suggestion-shortcut {
+    display: none;
+  }
+}
+
+/* Keep the form stable when validation appears. The menu uses the input's
+   own border as its anchor and can occupy this space while open. */
+.command-input-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  grid-template-rows: auto auto minmax(16px, auto);
+}
+.command-input-field input {
+  margin-bottom: 3px;
+}
+.command-input-field[data-validation-in-menu] > .command-status {
+  /* Preserve the height of wrapped warnings while the menu displays them. */
+  visibility: hidden;
+}
+/* Keep the Radix anchor independent of list height. Attaching the bottom
+   edge in CSS avoids a frame of drift while a resized list is measured. */
+.command-suggestions[data-state='open'] {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+}
+.command-suggestions[data-state='open'][data-side='top'] {
+  top: auto;
+  bottom: 0;
+}
+.command-suggestions.menu-surface {
+  width: var(--radix-popover-trigger-width);
+  max-width: var(--radix-popover-content-available-width);
+  max-height: min(266px, var(--suggestion-space));
+  display: flex;
+  flex-direction: column;
+  pointer-events: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.command-suggestions .choice-viewport {
+  max-height: 194px;
+  min-height: 44px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.command-suggestions .choice-viewport:empty {
+  min-height: 0;
+}
+.command-suggestions .menu-row {
+  justify-content: space-between;
+  cursor: pointer;
+}
+.command-suggestions .menu-row > div {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.command-suggestions .menu-row code {
+  flex: 0 0 auto;
+  max-width: 70%;
+}
+.command-suggestions code,
+.command-suggestions .menu-row small {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.command-suggestions .menu-row small,
+.command-suggestions .menu-row > span,
+.suggestion-title,
+.suggestion-message,
+.suggestion-details {
+  color: var(--muted-foreground);
+  font-size: 11px;
+  line-height: 1.45;
+}
+.command-suggestions .menu-row > span {
+  text-align: right;
+  flex: none;
+}
+@media (min-width: 521px) {
+  .command-suggestions .menu-row > span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+.suggestion-title,
+.suggestion-message,
+.suggestion-details {
+  padding: 5px 9px;
+}
+.suggestion-title,
+.suggestion-title button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.suggestion-title .command-status {
+  min-width: 0;
+}
+.suggestion-title > span {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.suggestion-title button {
+  flex: none;
+  gap: 4px;
+  color: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+.suggestion-title > span:first-child {
+  flex: 1;
+}
+.suggestion-title .suggestion-close {
+  justify-content: center;
+  margin: -4px -5px -4px 6px;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+.suggestion-close:hover {
+  background: var(--hover);
+}
+.suggestion-title button:hover {
+  color: var(--foreground);
+}
+.suggestion-title button[aria-expanded='true'] .motion-chevron {
+  rotate: 180deg;
+}
+.command-suggestions > .motion-panel {
+  flex: none;
+}
+.suggestion-details {
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 2px;
+  max-height: clamp(32px, var(--suggestion-space) - 80px, 112px);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.suggestion-details p {
+  margin: 0;
+  color: var(--foreground);
+}
+.suggestion-details code {
+  display: inline;
+  white-space: normal;
+}
+@media (max-width: 520px) {
+  .command-suggestions .menu-row {
+    min-height: 43px;
+    padding-inline: 6px;
+  }
+  .suggestion-title {
+    font-size: 10px;
+  }
+  .command-suggestions .menu-row > div {
+    display: block;
+  }
+  .command-suggestions .menu-row code {
+    max-width: 100%;
+  }
+}
+
+.command-suggestions[data-compact] .suggestion-title {
+  padding-block: 2px;
+}
+.command-suggestions[data-compact] .choice-viewport:not(:empty) {
+  min-height: 32px;
+}
+.command-suggestions[data-compact] .menu-row {
+  min-height: 32px;
+}
+@media (pointer: coarse) {
+  .command-suggestions[data-compact] .menu-row,
+  .command-suggestions[data-compact] .choice-viewport:not(:empty) {
+    min-height: 40px;
+  }
+}
+.command-suggestions[data-compact] .menu-row small {
+  display: none;
+}

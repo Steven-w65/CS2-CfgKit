@@ -1,0 +1,124 @@
+{
+  "label": {
+    "en": "Viewmodel",
+    "zh": "持枪视角"
+  },
+  "desc": {
+    "en": "Control weapon position, field of view, and preferred hand.",
+    "zh": "调整持枪位置、视野和惯用手。"
+  },
+  "heading": "Viewmodel",
+  "sections": {
+    "position-and-field-of-view": {
+      "label": {
+        "en": "Position and field of view",
+        "zh": "位置和视野"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "viewmodel_presetpos",
+      "label": {
+        "en": "Position preset",
+        "zh": "持枪位置预设"
+      },
+      "type": "enum",
+      "defaultValue": "1",
+      "description": {
+        "en": "CFG output applies the preset before any included custom FOV or offsets.",
+        "zh": "CFG 先应用预设，再执行已选的自定义视野或偏移。"
+      },
+      "section": "position-and-field-of-view",
+      "core": true,
+      "options": [
+        {
+          "value": "1",
+          "label": {
+            "en": "Desktop",
+            "zh": "桌面"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Classic",
+            "zh": "经典"
+          }
+        }
+      ]
+    },
+    {
+      "name": "viewmodel_fov",
+      "label": {
+        "en": "Field of view",
+        "zh": "持枪视野"
+      },
+      "type": "range",
+      "defaultValue": "60",
+      "min": 60,
+      "max": 68,
+      "step": 0.1,
+      "section": "position-and-field-of-view",
+      "core": true,
+      "preview": "fov"
+    },
+    {
+      "name": "viewmodel_offset_x",
+      "label": {
+        "en": "X offset",
+        "zh": "X 轴偏移"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": -2,
+      "max": 2.5,
+      "step": 0.01,
+      "section": "position-and-field-of-view",
+      "core": true,
+      "preview": "offsetX"
+    },
+    {
+      "name": "viewmodel_offset_y",
+      "label": {
+        "en": "Y offset",
+        "zh": "Y 轴偏移"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": -2,
+      "max": 2,
+      "step": 0.01,
+      "section": "position-and-field-of-view",
+      "core": true,
+      "preview": "offsetY"
+    },
+    {
+      "name": "viewmodel_offset_z",
+      "label": {
+        "en": "Z offset",
+        "zh": "Z 轴偏移"
+      },
+      "type": "range",
+      "defaultValue": "-1",
+      "min": -2,
+      "max": 2,
+      "step": 0.01,
+      "section": "position-and-field-of-view",
+      "core": true,
+      "preview": "offsetZ"
+    },
+    {
+      "name": "cl_prefer_lefthanded",
+      "label": {
+        "en": "Prefer left hand",
+        "zh": "优先左手持枪"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "position-and-field-of-view",
+      "core": true,
+      "preview": "leftHanded"
+    }
+  ]
+}

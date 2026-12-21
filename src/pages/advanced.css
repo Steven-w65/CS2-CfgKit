@@ -1,0 +1,130 @@
+.advanced-tabs > .motion-selection-rail {
+  --motion-rail-bg: var(--surface-elevated);
+}
+
+:root:is([data-motion='full'], [data-motion='reduced']) .advanced-tab-panel[data-state='active'] {
+  animation: motion-fade-in var(--motion-duration-normal) var(--motion-ease-out);
+}
+
+:root:is([data-motion='full'], [data-motion='reduced']) .database-empty {
+  animation: motion-fade-in var(--motion-duration-fast) var(--motion-ease-out);
+}
+
+.console-database .database-filter-toggle[aria-expanded='true'] {
+  background: var(--active);
+}
+
+.console-database .database-table tr:is([data-detail-selected], :has(.database-entry:focus-visible)) {
+  background: var(--active);
+}
+
+.console-database .database-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 16px;
+  row-gap: 3px;
+  margin: 8px 0 10px;
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+
+.console-database .database-filter-options {
+  margin-top: 0;
+}
+
+.console-database .database-search {
+  align-items: stretch;
+}
+
+.console-database .database-search .search-field {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.console-database .database-table {
+  min-width: 410px;
+}
+
+.console-database .database-table td {
+  vertical-align: middle;
+}
+
+.console-database .database-entry {
+  max-width: 100%;
+  padding: 1px 0;
+  color: var(--foreground);
+  font-weight: 600;
+  text-align: start;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.console-database .database-entry:hover,
+.console-database .database-entry:focus-visible {
+  text-decoration-color: currentColor;
+}
+
+.console-database .database-page .row-gap {
+  flex-wrap: nowrap;
+}
+
+.database-detail-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 7px 12px;
+  margin-block: 12px;
+  font-size: 13px;
+}
+
+.database-detail-fields dt {
+  color: var(--muted-foreground);
+}
+
+.database-detail-fields dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.database-detail-fields dd code + a,
+.database-detail-fields dd code:not(:first-child) {
+  display: block;
+  margin-top: 3px;
+}
+
+.database-detail-actions {
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 560px) {
+  .console-database .database-filter-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .console-database .database-table {
+    min-width: 0;
+    table-layout: fixed;
+  }
+
+  .console-database .database-table th:first-child {
+    width: 46%;
+  }
+
+  .console-database .database-table th:nth-child(2) {
+    width: 22%;
+  }
+
+  .console-database .database-table th:nth-child(3) {
+    width: 32%;
+  }
+
+  .console-database .database-table :is(th, td) {
+    min-width: 0;
+    padding-inline: 4px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

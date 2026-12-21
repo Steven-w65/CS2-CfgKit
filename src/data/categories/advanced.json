@@ -1,0 +1,20 @@
+{
+  "label": {
+    "en": "Advanced",
+    "zh": "高级配置"
+  },
+  "desc": {
+    "en": "Inspect source records, conversion decisions, and custom commands.",
+    "zh": "检查原始记录、转换结果和自定义指令。"
+  },
+  "heading": "Advanced",
+  "sections": {
+    "additional-parameters": {
+      "label": {
+        "en": "Additional parameters",
+        "zh": "其他参数"
+      }
+    }
+  },
+  "parameters": []
+}

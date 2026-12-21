@@ -1,0 +1,11 @@
+{
+  "build": {
+    "buildId": "27045800",
+    "platform": "windows-x86_64",
+    "steamDate": "2026-11-30",
+    "commit": "1b4b5da975d0ce9d749502bc6ab55263a7672484"
+  },
+  "convars": 4053,
+  "commands": 1141,
+  "schema": "0.13.0"
+}

@@ -1,0 +1,581 @@
+:root {
+  --motion-duration-instant: 80ms;
+  --motion-duration-fast: 120ms;
+  --motion-duration-normal: 180ms;
+  --motion-duration-smooth: 240ms;
+  --motion-duration-emphasized: 320ms;
+  --motion-duration-feedback: 900ms;
+  --motion-duration-locate: 675ms;
+  --motion-duration-breathe: 1400ms;
+  --motion-ease-selection: linear(0, 0.09, 0.27, 0.46, 0.63, 0.76, 0.86, 0.92, 0.96, 0.985, 1);
+  --motion-duration-press: 100ms;
+  --motion-duration-release: 160ms;
+  --motion-duration-icon-crossfade: 140ms;
+  --motion-scale-button: 0.985;
+  --motion-scale-icon: 0.97;
+  --motion-scale-subtle: 0.99;
+  --motion-scale-keycap: 0.98;
+  --motion-offset-keycap: 1px;
+  --motion-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --motion-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion]) {
+    --motion-duration-instant: 60ms;
+    --motion-duration-fast: 80ms;
+    --motion-duration-normal: 80ms;
+    --motion-duration-smooth: 80ms;
+    --motion-duration-emphasized: 80ms;
+    --motion-duration-icon-crossfade: var(--motion-duration-fast);
+  }
+}
+
+:root[data-motion='reduced'] {
+  --motion-duration-instant: 60ms;
+  --motion-duration-fast: 80ms;
+  --motion-duration-normal: 80ms;
+  --motion-duration-smooth: 80ms;
+  --motion-duration-emphasized: 80ms;
+  --motion-duration-icon-crossfade: var(--motion-duration-fast);
+}
+
+:root[data-motion='off'] {
+  --motion-duration-instant: 0ms;
+  --motion-duration-fast: 0ms;
+  --motion-duration-normal: 0ms;
+  --motion-duration-smooth: 0ms;
+  --motion-duration-emphasized: 0ms;
+  --motion-duration-icon-crossfade: 0ms;
+}
+
+:where(body, .topbar, .editor-sidebar, .cfg-dock) {
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-ease-in-out),
+    border-color var(--motion-duration-fast) var(--motion-ease-in-out),
+    color var(--motion-duration-fast) var(--motion-ease-in-out);
+}
+
+:where(button, [data-pressable], .editor-sidebar nav a, .sidebar-foot a, .data-source-link, .drop-area) {
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-ease-standard),
+    color var(--motion-duration-fast) var(--motion-ease-standard),
+    opacity var(--motion-duration-fast) var(--motion-ease-standard),
+    border-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+:where(input:not([type='range']), select, textarea, .filename-control, .key-search, .search-field) {
+  transition:
+    border-color var(--motion-duration-fast) var(--motion-ease-standard),
+    box-shadow var(--motion-duration-fast) var(--motion-ease-standard),
+    background-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+:where(.database-table tbody tr, .cfg-code-viewer .code-line:not(.cfg-line-followed)) {
+  transition: background-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+:is(.where-link, .back-link, .cfg-load-help, .database-entry) {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+  transition:
+    color var(--motion-duration-fast) var(--motion-ease-standard),
+    text-decoration-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+/* At tablet widths the sidebar and the compact toolbar exchange space.
+   Slide the fixed-width sidebar as a whole so its labels never reflow. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  @supports (interactivity: inert) and (interpolate-size: allow-keywords) {
+    :root[data-motion='full'] .is-editor {
+      --nav-resize: var(--motion-duration-smooth) var(--motion-ease-standard);
+    }
+    :root[data-motion='full'] :is(.editor-sidebar, .category-mobile, .top-guide.editor-guide) {
+      display: flex;
+      transition:
+        var(--nav-dimensions, margin-inline-start var(--nav-resize)),
+        opacity var(--motion-duration-fast) var(--motion-ease-standard),
+        background-color var(--motion-duration-fast) var(--motion-ease-standard),
+        color var(--motion-duration-fast) var(--motion-ease-standard),
+        border-color var(--motion-duration-fast) var(--motion-ease-standard),
+        visibility 0s linear var(--nav-hide-delay, 0s);
+    }
+    :root[data-motion='full'] :is(.category-mobile, .top-guide.editor-guide) {
+      interpolate-size: allow-keywords;
+      overflow: clip;
+      flex: none;
+    }
+    :root[data-motion='full'] .category-mobile {
+      --nav-dimensions: block-size var(--nav-resize), padding-block var(--nav-resize);
+      min-block-size: 0;
+      border-bottom: 0;
+      padding-bottom: 8px;
+      box-shadow: inset 0 -1px var(--border);
+    }
+    :root[data-motion='full'] .top-guide.editor-guide {
+      --nav-dimensions:
+        inline-size var(--nav-resize), padding-inline var(--nav-resize),
+        margin-inline-start var(--nav-resize);
+      inline-size: max-content;
+      white-space: nowrap;
+    }
+    :root[data-motion='full']
+      :is(
+        .sidebar-closed .editor-sidebar,
+        .editor:not(.sidebar-closed) .category-mobile,
+        .is-editor:not(:has(.sidebar-closed)) .top-guide.editor-guide
+      ) {
+      --nav-hide-delay: var(--motion-duration-smooth);
+      interactivity: inert;
+      visibility: hidden;
+      opacity: 0;
+    }
+    :root[data-motion='full'] .sidebar-closed .editor-sidebar {
+      margin-inline-start: calc(-1 * var(--sidebar-width));
+    }
+    :root[data-motion='full'] .editor:not(.sidebar-closed) .category-mobile {
+      block-size: 0;
+      padding-block: 0;
+    }
+    :root[data-motion='full'] .is-editor:not(:has(.sidebar-closed)) .top-guide.editor-guide {
+      inline-size: 0;
+      padding-inline: 0;
+      margin-inline-start: -5px;
+    }
+  }
+}
+
+/* Frequent choices and grouped tools acknowledge pressure without moving. */
+:is([data-pressable='static'], .choice-option):active:not(:disabled):not([data-disabled]):not(
+    [aria-disabled='true']
+  ) {
+  background-color: color-mix(in srgb, var(--foreground) 7%, var(--active));
+}
+
+:where(.press-layout, .press-visual) {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: inherit;
+  gap: inherit;
+  pointer-events: none;
+}
+
+.press-layout {
+  flex: 1;
+}
+
+.press-end {
+  margin-inline-start: auto;
+}
+
+:where([data-pressable]:not([data-pressable='static'])) {
+  --press-target-scale: var(--motion-scale-button);
+  --press-target-offset: 0px;
+}
+
+:where([data-pressable='icon']) {
+  --press-target-scale: var(--motion-scale-icon);
+}
+
+:where([data-pressable='subtle']) {
+  --press-target-scale: var(--motion-scale-subtle);
+}
+
+:where([data-pressable='keycap']) {
+  --press-target-scale: var(--motion-scale-keycap);
+  --press-target-offset: var(--motion-offset-keycap);
+}
+
+:root[data-motion='full']
+  :where([data-pressable]:not([data-pressable='static'])):active:not(
+    :disabled,
+    [aria-disabled='true'],
+    [data-disabled]
+  ) {
+  --press-scale: var(--press-target-scale);
+  --press-offset: var(--press-target-offset);
+  --press-duration: var(--motion-duration-press);
+  --press-ease: var(--motion-ease-standard);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  :root[data-motion='full']
+    :where([data-pressable]:not([data-pressable='static'])):active:not(:hover, :focus-visible) {
+    --press-scale: 1;
+    --press-offset: 0px;
+    --press-duration: var(--motion-duration-release);
+    --press-ease: var(--motion-ease-out);
+  }
+}
+
+:root[data-motion='full']
+  :where([data-pressable]:not([data-pressable='static']))
+  > .press-layout
+  > .press-visual {
+  scale: var(--press-scale, 1);
+  transform-origin: center;
+  transition: scale var(--press-duration, var(--motion-duration-release))
+    var(--press-ease, var(--motion-ease-out));
+}
+
+:root[data-motion='full'] :where([data-pressable='keycap']) > .press-layout > .press-visual {
+  translate: 0 var(--press-offset, 0px);
+  transition-property: scale, translate;
+}
+
+.switch {
+  transition:
+    background-color var(--motion-duration-normal) var(--motion-ease-standard),
+    border-color var(--motion-duration-normal) var(--motion-ease-standard);
+}
+.switch span {
+  transition: background-color var(--motion-duration-normal) var(--motion-ease-standard);
+}
+
+:root[data-motion='full'] .switch span {
+  transition:
+    transform var(--motion-duration-normal) var(--motion-ease-in-out),
+    background-color var(--motion-duration-normal) var(--motion-ease-standard);
+}
+
+.check-indicator,
+.key-filter-check {
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-ease-standard),
+    border-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+.motion-check {
+  opacity: 0;
+}
+:is([data-state='checked'], [aria-pressed='true']) .motion-check {
+  opacity: 1;
+}
+.check-indicator svg,
+.motion-check {
+  transition: opacity var(--motion-duration-fast) var(--motion-ease-standard);
+}
+:root[data-motion='full'] :is(.check-indicator svg, .motion-check) {
+  scale: 0.92;
+  transform-origin: center;
+  transition:
+    opacity var(--motion-duration-fast) var(--motion-ease-standard),
+    scale var(--motion-duration-normal) var(--motion-ease-out);
+}
+:root[data-motion='full'] input:is(:checked, :indeterminate) + .check-indicator svg,
+:root[data-motion='full'] :is([data-state='checked'], [aria-pressed='true']) .motion-check {
+  scale: 1;
+}
+
+.state-icon {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+}
+.state-icon > span {
+  display: grid;
+  place-items: center;
+}
+.motion-crossfade {
+  display: grid;
+}
+:is(.motion-crossfade, .state-icon) > span {
+  grid-area: 1 / 1;
+  opacity: 0;
+  transition: opacity var(--motion-duration-icon-crossfade) var(--motion-ease-out);
+}
+.motion-crossfade > span {
+  transition:
+    opacity var(--motion-duration-normal) var(--motion-ease-out),
+    visibility var(--motion-duration-normal) allow-discrete;
+}
+.motion-crossfade > [data-shown='false'] {
+  visibility: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+:is(.motion-crossfade, .state-icon) > [data-shown='true'] {
+  opacity: 1;
+}
+
+:where(.segmented, .motion-segmented, .editor-sidebar nav):has(> .motion-selection-rail) {
+  position: relative;
+  isolation: isolate;
+}
+
+.motion-selection-rail {
+  position: absolute;
+  inset: 0 auto auto 0;
+  z-index: -1;
+  pointer-events: none;
+  transform-origin: left top;
+  border-radius: 5px;
+  background: var(--motion-rail-bg, var(--background));
+  border: 1px solid var(--motion-rail-border, var(--border));
+}
+.motion-selection-rail:not([data-positioned]) {
+  display: none;
+}
+.motion-selection-rail[data-center-vertically] {
+  inset-block: 0;
+  margin-block: auto;
+}
+.editor-sidebar nav > .motion-selection-rail {
+  --motion-rail-bg: var(--active);
+  --motion-rail-border: transparent;
+  border-radius: 6px;
+}
+.editor-sidebar nav:has(> .motion-selection-rail[data-positioned]) a.active,
+.segmented:has(> .motion-selection-rail[data-positioned])
+  > button:is([aria-pressed='true'], [data-state='active']),
+.motion-segmented:has(> .motion-selection-rail[data-positioned]) > button[aria-pressed='true'] {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.param-label .modified-dot {
+  opacity: 0;
+  transition: opacity var(--motion-duration-fast) var(--motion-ease-standard);
+}
+.param-label .modified-dot[data-modified='true'] {
+  opacity: 1;
+}
+.reset-slot .icon-button,
+.key-search .picker-clear {
+  transition:
+    opacity var(--motion-duration-fast) var(--motion-ease-out),
+    visibility var(--motion-duration-fast) allow-discrete,
+    background-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+.reset-slot[data-changed='false'] .icon-button,
+.key-search .picker-clear[aria-hidden='true'] {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+:root[data-motion='full'] .param-label .modified-dot {
+  scale: 0.6;
+  transition-property: opacity, scale;
+}
+:root[data-motion='full'] .param-label .modified-dot[data-modified='true'] {
+  scale: 1;
+}
+.search-located {
+  box-shadow: inset 2px 0 var(--border-hover);
+}
+:root:is([data-motion='reduced'], [data-motion='off']) .search-located {
+  background-color: var(--active);
+}
+
+.motion-details > summary:has(.motion-chevron) {
+  list-style: none;
+}
+.motion-details > summary:has(.motion-chevron)::-webkit-details-marker {
+  display: none;
+}
+.motion-chevron {
+  display: inline-block;
+  flex: none;
+  vertical-align: -2px;
+}
+.motion-rotate,
+.motion-chevron {
+  rotate: 0deg;
+  transform-origin: center;
+  transform-box: view-box;
+}
+.motion-details[open] > summary .motion-chevron,
+[aria-expanded='true'] .motion-chevron {
+  rotate: 90deg;
+}
+.motion-panel {
+  display: flow-root;
+  /* Paired panels must give up and occupy space at the same rate. */
+  --motion-fold-duration: var(--motion-duration-smooth);
+}
+.motion-disclosure[data-state='closed'] {
+  display: none;
+}
+@supports (interpolate-size: allow-keywords) and (transition-behavior: allow-discrete) and
+  (interactivity: inert) and selector(details::details-content) {
+  :root[data-motion='full'] :is(.motion-details, .motion-disclosure):not([data-motion-instant]) {
+    interpolate-size: allow-keywords;
+  }
+  :root[data-motion='full'] .motion-details:not([data-motion-instant])::details-content,
+  :root[data-motion='full'] .motion-disclosure:not([data-motion-instant]) {
+    /* Keep child margins inside the animated height. overflow: clip alone lets them collapse. */
+    display: flow-root;
+    /* Flex/grid auto minima would clamp the first and last frames to the content height. */
+    min-block-size: 0;
+    block-size: 0;
+    content-visibility: hidden;
+    overflow: clip;
+    transition:
+      block-size var(--motion-fold-duration, var(--motion-duration-normal)) var(--motion-ease-out),
+      content-visibility var(--motion-fold-duration, var(--motion-duration-normal)) allow-discrete;
+  }
+  :root[data-motion='full'] .motion-details:not([open], [data-motion-instant])::details-content {
+    interactivity: inert;
+  }
+  :root[data-motion='full'] .motion-details[open]:not([data-motion-instant])::details-content,
+  :root[data-motion='full'] .motion-disclosure[data-state='open']:not([data-motion-instant]) {
+    block-size: auto;
+    content-visibility: visible;
+    /* Tab can reach the new content even before the first painted frame. */
+    transition-property: block-size;
+    transition-duration: var(--motion-duration-smooth);
+  }
+}
+:root[data-motion='full'] :is(.motion-rotate, .motion-chevron) {
+  transition: rotate var(--motion-duration-normal) var(--motion-ease-in-out);
+}
+:root[data-motion='full'] .motion-details[data-motion-instant] .motion-chevron {
+  transition: none;
+}
+
+/* Transitions reverse from the current frame, including during rapid reopening. */
+:root[data-motion='full'] .modal:not(.settings-dialog) {
+  --dialog-in-translate: 0 7px;
+  --dialog-out-translate: 0 4px;
+}
+:root[data-motion='full'] .modal.command-palette {
+  --dialog-in-translate: 0 6px;
+  --dialog-out-translate: 0 3px;
+}
+:root[data-motion='full'] .palette-overlay {
+  --dialog-in-duration: var(--motion-duration-fast);
+}
+:root[data-motion='full'] :is(.visual-dialog, .visual-dialog-overlay) {
+  --dialog-in-duration: var(--motion-duration-smooth);
+  --dialog-out-duration: var(--motion-duration-normal);
+}
+:root[data-motion='reduced']
+  :is(.command-palette, .palette-overlay, .visual-dialog, .visual-dialog-overlay) {
+  --dialog-in-duration: var(--motion-duration-instant);
+  --dialog-out-duration: var(--motion-duration-instant);
+}
+:is(.overlay, .modal, .visual-dialog)[data-state] {
+  --surface-duration: var(--dialog-in-duration, var(--motion-duration-normal));
+  --surface-ease: var(--motion-ease-out);
+  transition:
+    opacity var(--surface-duration) var(--surface-ease),
+    translate var(--surface-duration) var(--surface-ease),
+    background-color var(--motion-duration-fast) var(--motion-ease-in-out),
+    border-color var(--motion-duration-fast) var(--motion-ease-in-out),
+    color var(--motion-duration-fast) var(--motion-ease-in-out),
+    var(--dialog-resize, height 0s);
+}
+@starting-style {
+  :is(.overlay, .modal, .visual-dialog)[data-state='open'] {
+    opacity: 0;
+    translate: var(--dialog-in-translate, none);
+  }
+}
+:is(.overlay, .modal, .visual-dialog)[data-state='closed'] {
+  --surface-duration: var(--dialog-out-duration, var(--motion-duration-fast));
+  --surface-ease: var(--motion-ease-in);
+  opacity: 0;
+  translate: var(--dialog-out-translate, none);
+  pointer-events: none !important;
+}
+:root:not([data-motion='off']) :is(.overlay, .modal, .visual-dialog)[data-state='closed'] {
+  /* Radix Presence tracks CSS animations, not transitions. Keep the inert layer until exit. */
+  animation: motion-hide var(--surface-duration) step-end forwards;
+}
+@keyframes motion-hide {
+  to {
+    visibility: hidden;
+  }
+}
+
+.motion-tooltip {
+  z-index: 30;
+  max-width: min(280px, calc(100vw - 20px));
+  padding: 5px 9px;
+  border-radius: 6px;
+  background: var(--foreground);
+  color: var(--background);
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.motion-row {
+  display: grid;
+  grid-template-rows: 1fr;
+  margin-top: var(--row-gap, 0px);
+  transition: opacity var(--motion-duration-fast) var(--motion-ease-out);
+}
+.motion-row-clip {
+  min-height: 0;
+  overflow: hidden;
+  border-radius: inherit;
+}
+.motion-row[data-visible='false'] {
+  opacity: 0;
+  pointer-events: none;
+}
+:root[data-motion='full'] .motion-row {
+  transition-property: grid-template-rows, margin-top, opacity;
+}
+:root[data-motion='full'] .motion-row[data-visible='false'] {
+  grid-template-rows: 0fr;
+  margin-top: 0;
+}
+@starting-style {
+  .motion-row[data-visible='true'] {
+    opacity: 0;
+  }
+  :root[data-motion='full'] .motion-row[data-visible='true'] {
+    grid-template-rows: 0fr;
+    margin-top: 0;
+  }
+}
+:root[data-motion='full'] .spin {
+  animation: motion-spin var(--motion-duration-feedback) linear infinite;
+}
+:root[data-motion='full'] .search-located {
+  animation: motion-locate var(--locate-duration, var(--motion-duration-feedback)) var(--motion-ease-out);
+}
+:root[data-motion='full'] :where(.import-page, .cfg-export-page, .cfg-full-preview, .guide-page) {
+  animation: motion-page-in var(--motion-duration-normal) var(--motion-ease-out);
+}
+:root[data-motion='reduced'] :where(.import-page, .cfg-export-page, .cfg-full-preview, .guide-page) {
+  animation: motion-fade-in var(--motion-duration-fast) var(--motion-ease-out);
+}
+
+@keyframes motion-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+:root:not([data-motion='off']) .key-details[data-selected='true'] .key-detail-value {
+  animation: motion-feedback-in var(--motion-duration-fast) var(--motion-ease-out);
+}
+@keyframes motion-feedback-in {
+  from {
+    opacity: 0.55;
+  }
+}
+@keyframes motion-page-in {
+  from {
+    opacity: 0.72;
+    translate: 0 5px;
+  }
+}
+@keyframes motion-locate {
+  from {
+    background-color: var(--active);
+  }
+}
+@keyframes motion-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

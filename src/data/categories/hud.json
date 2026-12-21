@@ -1,0 +1,344 @@
+{
+  "label": {
+    "en": "HUD & interface",
+    "zh": "HUD 与界面"
+  },
+  "desc": {
+    "en": "Adjust HUD visibility, scale, color, and equipment information.",
+    "zh": "调整 HUD 显示、尺寸、颜色和装备信息。"
+  },
+  "heading": "HUD",
+  "sections": {
+    "interface-appearance": {
+      "label": {
+        "en": "Interface appearance",
+        "zh": "界面外观"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "hud_scaling",
+      "label": {
+        "en": "HUD scale",
+        "zh": "HUD 缩放"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.9,
+      "max": 1.1,
+      "step": 0.01,
+      "section": "interface-appearance",
+      "core": true
+    },
+    {
+      "name": "cl_hud_color",
+      "label": {
+        "en": "HUD color",
+        "zh": "HUD 颜色"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "interface-appearance",
+      "core": true,
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Team color",
+            "zh": "队伍颜色"
+          },
+          "swatch": "#777e8b"
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "White",
+            "zh": "白色"
+          },
+          "swatch": "#dedede"
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Bright white",
+            "zh": "亮白色"
+          },
+          "swatch": "#ffffff"
+        },
+        {
+          "value": "3",
+          "label": {
+            "en": "Light blue",
+            "zh": "浅蓝色"
+          },
+          "swatch": "#9bc5ec"
+        },
+        {
+          "value": "4",
+          "label": {
+            "en": "Blue",
+            "zh": "蓝色"
+          },
+          "swatch": "#5672db"
+        },
+        {
+          "value": "5",
+          "label": {
+            "en": "Purple",
+            "zh": "紫色"
+          },
+          "swatch": "#aa6bd2"
+        },
+        {
+          "value": "6",
+          "label": {
+            "en": "Red",
+            "zh": "红色"
+          },
+          "swatch": "#df5156"
+        },
+        {
+          "value": "7",
+          "label": {
+            "en": "Orange",
+            "zh": "橙色"
+          },
+          "swatch": "#e58b47"
+        },
+        {
+          "value": "8",
+          "label": {
+            "en": "Yellow",
+            "zh": "黄色"
+          },
+          "swatch": "#e6c74e"
+        },
+        {
+          "value": "9",
+          "label": {
+            "en": "Green",
+            "zh": "绿色"
+          },
+          "swatch": "#71b846"
+        },
+        {
+          "value": "10",
+          "label": {
+            "en": "Aqua",
+            "zh": "青色"
+          },
+          "swatch": "#56c5ac"
+        },
+        {
+          "value": "11",
+          "label": {
+            "en": "Pink",
+            "zh": "粉色"
+          },
+          "swatch": "#e495be"
+        },
+        {
+          "value": "12",
+          "label": {
+            "en": "Teammate color",
+            "zh": "队友颜色"
+          },
+          "swatch": "#94a795"
+        }
+      ]
+    },
+    {
+      "name": "safezonex",
+      "label": {
+        "en": "Horizontal safe zone",
+        "zh": "水平安全区域"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "section": "interface-appearance"
+    },
+    {
+      "name": "safezoney",
+      "label": {
+        "en": "Vertical safe zone",
+        "zh": "垂直安全区域"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.8,
+      "max": 1,
+      "step": 0.01,
+      "section": "interface-appearance"
+    },
+    {
+      "name": "cl_showloadout",
+      "label": {
+        "en": "Show loadout",
+        "zh": "显示装备栏"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "interface-appearance"
+    },
+    {
+      "name": "hud_showtargetid",
+      "label": {
+        "en": "Show target names",
+        "zh": "显示目标名称"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "interface-appearance"
+    },
+    {
+      "name": "cl_teammate_colors_show",
+      "label": {
+        "en": "Teammate colors",
+        "zh": "队友颜色"
+      },
+      "type": "enum",
+      "defaultValue": "1",
+      "section": "interface-appearance",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Off",
+            "zh": "关闭"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Colors",
+            "zh": "颜色"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Colors and letters",
+            "zh": "颜色与字母"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_teamid_overhead_mode",
+      "label": {
+        "en": "Overhead teammate info",
+        "zh": "队友头顶信息"
+      },
+      "type": "enum",
+      "defaultValue": "3",
+      "section": "interface-appearance",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Off",
+            "zh": "关闭"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Markers",
+            "zh": "标记"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Markers and name",
+            "zh": "标记与名称"
+          }
+        },
+        {
+          "value": "3",
+          "label": {
+            "en": "Name and equipment",
+            "zh": "名称与装备"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_teamid_overhead_colors_show",
+      "label": {
+        "en": "Use teammate colors overhead",
+        "zh": "头顶信息使用队友颜色"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "interface-appearance"
+    },
+    {
+      "name": "cl_teamcounter_playercount_instead_of_avatars",
+      "label": {
+        "en": "Use player counts instead of avatars",
+        "zh": "以存活人数替代头像"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "interface-appearance"
+    },
+    {
+      "name": "cl_hide_avatar_images",
+      "label": {
+        "en": "Player avatars",
+        "zh": "玩家头像"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "interface-appearance",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Show all",
+            "zh": "显示所有"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Hide all",
+            "zh": "隐藏所有"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Friends only",
+            "zh": "仅好友"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_show_clan_in_death_notice",
+      "label": {
+        "en": "Clan tags in death notices",
+        "zh": "死亡提示显示战队标签"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "interface-appearance"
+    },
+    {
+      "name": "cl_weapon_selection_rarity_color",
+      "label": {
+        "en": "Weapon rarity colors",
+        "zh": "武器选择显示稀有度颜色"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "interface-appearance"
+    }
+  ]
+}

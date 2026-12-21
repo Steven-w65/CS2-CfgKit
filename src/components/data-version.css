@@ -1,0 +1,5 @@
+.data-source-link {
+  color: var(--foreground);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

@@ -1,0 +1,951 @@
+{
+  "label": {
+    "en": "Sound & voice",
+    "zh": "声音与语音"
+  },
+  "desc": {
+    "en": "Edit engine values for audio, team voice, and music.",
+    "zh": "编辑游戏声音、队伍语音和音乐的引擎数值。"
+  },
+  "heading": "Audio",
+  "sections": {
+    "main-audio": {
+      "label": {
+        "en": "Main audio",
+        "zh": "主音频"
+      },
+      "exportGroup": true
+    },
+    "voice": {
+      "label": {
+        "en": "Voice",
+        "zh": "语音"
+      },
+      "exportGroup": true
+    },
+    "music": {
+      "label": {
+        "en": "Music",
+        "zh": "音乐"
+      },
+      "exportGroup": true
+    },
+    "advanced-music-casual": {
+      "label": {
+        "en": "Advanced music · Casual",
+        "zh": "高级音乐 · 休闲"
+      },
+      "collapsed": true,
+      "exportGroup": true
+    },
+    "advanced-music-arms-race": {
+      "label": {
+        "en": "Advanced music · Arms Race",
+        "zh": "高级音乐 · 军备竞赛"
+      },
+      "collapsed": true,
+      "exportGroup": true
+    },
+    "advanced-music-deathmatch": {
+      "label": {
+        "en": "Advanced music · Deathmatch",
+        "zh": "高级音乐 · 死亡竞赛"
+      },
+      "collapsed": true,
+      "exportGroup": true
+    },
+    "advanced-music-rush": {
+      "label": {
+        "en": "Advanced music · Rush",
+        "zh": "高级音乐 · 冲锋"
+      },
+      "collapsed": true,
+      "exportGroup": true
+    }
+  },
+  "parameters": [
+    {
+      "name": "volume",
+      "label": {
+        "en": "Master volume",
+        "zh": "主音量"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "main-audio",
+      "core": true
+    },
+    {
+      "name": "snd_gamevolume",
+      "label": {
+        "en": "Game volume",
+        "zh": "游戏音量"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "main-audio"
+    },
+    {
+      "name": "snd_headphone_eq",
+      "label": {
+        "en": "Headphone EQ preset",
+        "zh": "耳机 EQ 预设"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "main-audio",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Natural",
+            "zh": "自然"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Crisp",
+            "zh": "清晰"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Smooth",
+            "zh": "柔和"
+          }
+        }
+      ]
+    },
+    {
+      "name": "snd_spatialize_lerp",
+      "label": {
+        "en": "Left / right isolation",
+        "zh": "左右声道隔离"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "min": 0,
+      "max": 1,
+      "step": 0.01,
+      "section": "main-audio"
+    },
+    {
+      "name": "snd_steamaudio_enable_perspective_correction",
+      "label": {
+        "en": "Perspective correction",
+        "zh": "听觉透视校正"
+      },
+      "type": "boolean",
+      "defaultValue": "1",
+      "section": "main-audio"
+    },
+    {
+      "name": "snd_mute_losefocus",
+      "label": {
+        "en": "Mute in background",
+        "zh": "后台静音"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "main-audio"
+    },
+    {
+      "name": "snd_menumap_volume",
+      "label": {
+        "en": "Menu ambience volume",
+        "zh": "菜单环境音量"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "main-audio"
+    },
+    {
+      "name": "voice_modenable",
+      "label": {
+        "en": "Enable voice chat",
+        "zh": "启用语音聊天"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "voice",
+      "core": true
+    },
+    {
+      "name": "snd_voipvolume",
+      "label": {
+        "en": "Teammate voice volume",
+        "zh": "队友语音音量"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 2,
+      "step": 0.001,
+      "section": "voice",
+      "core": true
+    },
+    {
+      "name": "voice_always_sample_mic",
+      "label": {
+        "en": "Streamlined push to talk",
+        "zh": "简化按键通话"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "voice"
+    },
+    {
+      "name": "voice_threshold",
+      "label": {
+        "en": "Microphone threshold (dB)",
+        "zh": "麦克风阈值（dB）"
+      },
+      "type": "range",
+      "defaultValue": "-120",
+      "min": -120,
+      "max": -0.001,
+      "step": 0.001,
+      "section": "voice",
+      "storageKeys": ["voice_threshold$2"]
+    },
+    {
+      "name": "snd_musicvolume",
+      "label": {
+        "en": "Master music volume",
+        "zh": "音乐总音量"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music",
+      "storageKeys": ["snd_musicvolume$2"]
+    },
+    {
+      "name": "snd_menumusic_volume",
+      "label": {
+        "en": "Main menu",
+        "zh": "主菜单"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_roundstart_volume",
+      "label": {
+        "en": "Round start",
+        "zh": "回合开始"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_roundaction_volume",
+      "label": {
+        "en": "Round action",
+        "zh": "回合行动"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_roundend_volume",
+      "label": {
+        "en": "Round end",
+        "zh": "回合结束"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_mvp_volume",
+      "label": {
+        "en": "MVP anthem",
+        "zh": "MVP 音乐"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_deathcamera_volume",
+      "label": {
+        "en": "Death camera",
+        "zh": "死亡镜头"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_mapobjective_volume",
+      "label": {
+        "en": "Map objective",
+        "zh": "地图目标"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_tensecondwarning_volume",
+      "label": {
+        "en": "Ten-second warning",
+        "zh": "十秒警告"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "music"
+    },
+    {
+      "name": "snd_mute_mvp_music_live_players",
+      "label": {
+        "en": "Mute MVP music while both teams have survivors",
+        "zh": "双方均有存活玩家时关闭 MVP 音乐"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "section": "music"
+    },
+    {
+      "name": "snd_menumusic_volume_casual",
+      "label": {
+        "en": "Main menu",
+        "zh": "主菜单"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_roundstart_volume_casual",
+      "label": {
+        "en": "Round start",
+        "zh": "回合开始"
+      },
+      "type": "range",
+      "defaultValue": "0.0225",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_roundaction_volume_casual",
+      "label": {
+        "en": "Round action",
+        "zh": "回合行动"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_roundend_volume_casual",
+      "label": {
+        "en": "Round end",
+        "zh": "回合结束"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_mvp_volume_casual",
+      "label": {
+        "en": "MVP anthem",
+        "zh": "MVP 音乐"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_deathcamera_volume_casual",
+      "label": {
+        "en": "Death camera",
+        "zh": "死亡镜头"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_mapobjective_volume_casual",
+      "label": {
+        "en": "Map objective",
+        "zh": "地图目标"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_tensecondwarning_volume_casual",
+      "label": {
+        "en": "Ten-second warning",
+        "zh": "十秒警告"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-casual"
+    },
+    {
+      "name": "snd_menumusic_volume_armsrace",
+      "label": {
+        "en": "Main menu",
+        "zh": "主菜单"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_roundstart_volume_armsrace",
+      "label": {
+        "en": "Round start",
+        "zh": "回合开始"
+      },
+      "type": "range",
+      "defaultValue": "0.0225",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_roundaction_volume_armsrace",
+      "label": {
+        "en": "Round action",
+        "zh": "回合行动"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_roundend_volume_armsrace",
+      "label": {
+        "en": "Round end",
+        "zh": "回合结束"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_mvp_volume_armsrace",
+      "label": {
+        "en": "MVP anthem",
+        "zh": "MVP 音乐"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_deathcamera_volume_armsrace",
+      "label": {
+        "en": "Death camera",
+        "zh": "死亡镜头"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_mapobjective_volume_armsrace",
+      "label": {
+        "en": "Map objective",
+        "zh": "地图目标"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_tensecondwarning_volume_armsrace",
+      "label": {
+        "en": "Ten-second warning",
+        "zh": "十秒警告"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-arms-race"
+    },
+    {
+      "name": "snd_menumusic_volume_deathmatch",
+      "label": {
+        "en": "Main menu",
+        "zh": "主菜单"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_roundstart_volume_deathmatch",
+      "label": {
+        "en": "Round start",
+        "zh": "回合开始"
+      },
+      "type": "range",
+      "defaultValue": "0.0225",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_roundaction_volume_deathmatch",
+      "label": {
+        "en": "Round action",
+        "zh": "回合行动"
+      },
+      "type": "range",
+      "defaultValue": "0",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_roundend_volume_deathmatch",
+      "label": {
+        "en": "Round end",
+        "zh": "回合结束"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_mvp_volume_deathmatch",
+      "label": {
+        "en": "MVP anthem",
+        "zh": "MVP 音乐"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_deathcamera_volume_deathmatch",
+      "label": {
+        "en": "Death camera",
+        "zh": "死亡镜头"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_mapobjective_volume_deathmatch",
+      "label": {
+        "en": "Map objective",
+        "zh": "地图目标"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_tensecondwarning_volume_deathmatch",
+      "label": {
+        "en": "Ten-second warning",
+        "zh": "十秒警告"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-deathmatch"
+    },
+    {
+      "name": "snd_menumusic_volume_rush",
+      "label": {
+        "en": "Main menu",
+        "zh": "主菜单"
+      },
+      "type": "range",
+      "defaultValue": "0.04",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_roundstart_volume_rush",
+      "label": {
+        "en": "Round start",
+        "zh": "回合开始"
+      },
+      "type": "range",
+      "defaultValue": "0.0225",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_roundaction_volume_rush",
+      "label": {
+        "en": "Round action",
+        "zh": "回合行动"
+      },
+      "type": "range",
+      "defaultValue": "0.0064",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_roundend_volume_rush",
+      "label": {
+        "en": "Round end",
+        "zh": "回合结束"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_mvp_volume_rush",
+      "label": {
+        "en": "MVP anthem",
+        "zh": "MVP 音乐"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_deathcamera_volume_rush",
+      "label": {
+        "en": "Death camera",
+        "zh": "死亡镜头"
+      },
+      "type": "range",
+      "defaultValue": "0.16",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_mapobjective_volume_rush",
+      "label": {
+        "en": "Map objective",
+        "zh": "地图目标"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    },
+    {
+      "name": "snd_tensecondwarning_volume_rush",
+      "label": {
+        "en": "Ten-second warning",
+        "zh": "十秒警告"
+      },
+      "type": "range",
+      "defaultValue": "0.01",
+      "description": {
+        "en": "Engine gain value.",
+        "zh": "引擎增益数值。"
+      },
+      "min": 0,
+      "max": 1,
+      "step": 0.0001,
+      "section": "advanced-music-rush"
+    }
+  ]
+}

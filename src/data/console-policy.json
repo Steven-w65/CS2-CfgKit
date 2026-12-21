@@ -1,0 +1,12 @@
+{
+  "privateNames": ["name", "cl_name", "hostname", "sound_device_override", "voice_device_override"],
+  "protectedDirectives": [
+    "unbindall",
+    "binddefaults",
+    "host_writeconfig",
+    "host_writeconfig_with_prompt",
+    "writeconfig",
+    "writekeybindings",
+    "exec_async"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "label": {
+    "en": "Mouse & sensitivity",
+    "zh": "鼠标与灵敏度"
+  },
+  "desc": {
+    "en": "Fine-tune aim, look direction, and scoped sensitivity.",
+    "zh": "精确调整瞄准、视角方向和开镜灵敏度。"
+  },
+  "heading": "Mouse & Sensitivity",
+  "sections": {
+    "sensitivity": {
+      "label": {
+        "en": "Sensitivity",
+        "zh": "灵敏度"
+      }
+    },
+    "advanced-input": {
+      "label": {
+        "en": "Advanced input",
+        "zh": "高级输入参数"
+      },
+      "collapsed": true
+    }
+  },
+  "parameters": [
+    {
+      "name": "sensitivity",
+      "label": {
+        "en": "Mouse sensitivity",
+        "zh": "鼠标灵敏度"
+      },
+      "type": "range",
+      "defaultValue": "1.25",
+      "min": 0.0001,
+      "max": 8,
+      "step": 0.0001,
+      "section": "sensitivity",
+      "core": true,
+      "preview": "edpi",
+      "suggested": true
+    },
+    {
+      "name": "zoom_sensitivity_ratio",
+      "label": {
+        "en": "Zoom sensitivity multiplier",
+        "zh": "开镜灵敏度倍率"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.01,
+      "max": 3,
+      "step": 0.01,
+      "section": "sensitivity",
+      "core": true
+    },
+    {
+      "name": "m_yaw",
+      "label": {
+        "en": "Horizontal sensitivity factor",
+        "zh": "水平灵敏度系数"
+      },
+      "type": "number",
+      "defaultValue": "0.022",
+      "section": "advanced-input"
+    },
+    {
+      "name": "m_pitch",
+      "label": {
+        "en": "Vertical sensitivity factor",
+        "zh": "垂直灵敏度系数"
+      },
+      "type": "number",
+      "defaultValue": "0.022",
+      "description": {
+        "en": "The game’s separate Invert Mouse setting uses the MOUSE_Y analog binding.",
+        "zh": "游戏的反转鼠标设置使用 MOUSE_Y 模拟绑定。"
+      },
+      "section": "advanced-input"
+    },
+    {
+      "name": "cl_debounce_zoom",
+      "label": {
+        "en": "Prevent held zoom cycling",
+        "zh": "防止按住开镜键循环切换倍率"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "sensitivity"
+    }
+  ]
+}

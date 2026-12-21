@@ -1,0 +1,248 @@
+{
+  "label": {
+    "en": "Game preferences",
+    "zh": "游戏偏好"
+  },
+  "desc": {
+    "en": "Manage gameplay, communication, and accessibility preferences.",
+    "zh": "编辑游戏玩法、通信和辅助偏好。"
+  },
+  "heading": "Game",
+  "sections": {
+    "gameplay-preferences": {
+      "label": {
+        "en": "Gameplay preferences",
+        "zh": "游戏行为"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "con_enable",
+      "label": {
+        "en": "Enable developer console",
+        "zh": "启用开发者控制台"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences",
+      "core": true
+    },
+    {
+      "name": "cl_sniper_auto_rezoom",
+      "label": {
+        "en": "Automatically rezoom after a shot",
+        "zh": "射击后自动重新开镜"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_use_opens_buy_menu",
+      "label": {
+        "en": "Open buy menu with Use",
+        "zh": "使用键打开购买菜单"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_buywheel_nonumberpurchasing",
+      "label": {
+        "en": "Disable number purchases",
+        "zh": "停用数字键购买"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_buywheel_donate_key",
+      "label": {
+        "en": "Buy menu donation modifier",
+        "zh": "购买菜单捐赠修饰键"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "gameplay-preferences",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Left Ctrl",
+            "zh": "左 Ctrl"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Left Alt",
+            "zh": "左 Alt"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Left Shift",
+            "zh": "左 Shift"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_silencer_mode",
+      "label": {
+        "en": "Allow detaching silencers",
+        "zh": "允许拆除消音器"
+      },
+      "type": "boolean",
+      "defaultValue": "0",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_autohelp",
+      "label": {
+        "en": "Automatic help",
+        "zh": "自动帮助"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "gameinstructor_enable",
+      "label": {
+        "en": "Game instructor",
+        "zh": "游戏教学提示"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "option_duck_method",
+      "label": {
+        "en": "Toggle crouch",
+        "zh": "切换式下蹲"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "option_speed_method",
+      "label": {
+        "en": "Toggle walk",
+        "zh": "切换式静步"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_mute_enemy_team",
+      "label": {
+        "en": "Mute enemy team",
+        "zh": "静音敌方队伍"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_mute_all_but_friends_and_party",
+      "label": {
+        "en": "Limit communications to friends and party",
+        "zh": "仅接收好友及小队通信"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "gameplay-preferences",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Off",
+            "zh": "关闭"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Noncompetitive modes",
+            "zh": "非竞技模式"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "All modes",
+            "zh": "所有模式"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_allow_animated_avatars",
+      "label": {
+        "en": "Allow animated avatars",
+        "zh": "允许动态头像"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_invites_only_friends",
+      "label": {
+        "en": "Invites from friends only",
+        "zh": "仅接收好友邀请"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_invites_only_mainmenu",
+      "label": {
+        "en": "Invites in main menu only",
+        "zh": "仅在主菜单接收邀请"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_sanitize_player_names",
+      "label": {
+        "en": "Filter player names",
+        "zh": "过滤玩家名称"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "cl_inventory_radial_immediate_select",
+      "label": {
+        "en": "Select highlighted radial item immediately",
+        "zh": "立即选择轮盘高亮物品"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "gameplay-preferences"
+    },
+    {
+      "name": "r_drawtracers_firstperson",
+      "label": {
+        "en": "Show first-person tracers",
+        "zh": "显示第一人称曳光弹"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "gameplay-preferences"
+    }
+  ]
+}

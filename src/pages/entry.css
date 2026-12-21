@@ -1,0 +1,123 @@
+.home-page .drop-area,
+.import-page .drop-area,
+.home-page .start-card {
+  transition:
+    background-color var(--motion-duration-fast) var(--motion-ease-out),
+    border-color var(--motion-duration-fast) var(--motion-ease-out);
+}
+
+.home-page .upload-icon,
+.home-page .start-icon,
+.home-page .start-arrow {
+  transition:
+    color var(--motion-duration-fast) var(--motion-ease-out),
+    scale var(--motion-duration-fast) var(--motion-ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .home-page .drop-area:not(.is-dragging):hover,
+  .import-page .drop-area:not(.is-dragging):hover {
+    background: var(--hover);
+    border-color: var(--border-hover);
+  }
+
+  .home-page a.start-card:hover {
+    background: var(--hover);
+    border-color: var(--input-border);
+  }
+
+  .home-page .start-card:not(:disabled):hover :is(.start-icon, .start-arrow) {
+    color: var(--foreground);
+  }
+}
+
+:root[data-motion='full'] .home-page .drop-area.is-dragging .upload-icon {
+  scale: 1.04;
+}
+
+:root[data-motion='full'] .home-page[data-first-entrance] {
+  --home-step: calc(var(--motion-duration-normal) / 4);
+  --home-long: calc(var(--motion-duration-emphasized) + var(--motion-duration-instant) / 2);
+  --home-resume-offset: 0ms;
+}
+
+:root[data-motion='full'] .home-page[data-first-entrance]:has(.resume-card) {
+  --home-resume-offset: var(--home-step);
+}
+
+:root[data-motion='full']
+  .home-page[data-first-entrance]
+  :is(
+    .home-kicker,
+    .home-hero h1,
+    .home-subtitle,
+    .start-card,
+    .drop-area,
+    .or-divider,
+    .where-link,
+    .home-footer-inner
+  ) {
+  animation: home-entrance var(--home-duration) var(--motion-ease-out) var(--home-delay, 0ms) backwards;
+}
+
+.home-page .home-kicker,
+.home-page .home-hero h1 {
+  --home-duration: var(--home-long);
+  --home-rise: 8px;
+}
+
+.home-page .home-subtitle {
+  --home-duration: var(--motion-duration-emphasized);
+  --home-delay: var(--home-step);
+  --home-rise: 6px;
+}
+
+.home-page .resume-card {
+  --home-duration: calc(var(--motion-duration-emphasized) - var(--motion-duration-fast) / 6);
+  --home-delay: calc(var(--home-step) * 2);
+  --home-rise: 8px;
+}
+
+.home-page .drop-area {
+  --home-duration: var(--home-long);
+  --home-delay: calc(var(--home-step) * 2 + var(--home-resume-offset));
+  --home-rise: 10px;
+}
+
+.home-page :is(.start-card:not(.resume-card), .or-divider) {
+  --home-duration: var(--motion-duration-emphasized);
+  --home-delay: calc(var(--home-step) * 3 + var(--home-resume-offset));
+  --home-rise: 8px;
+}
+
+.home-page :is(.where-link, .home-footer-inner) {
+  --home-duration: var(--motion-duration-smooth);
+  --home-delay: calc(var(--home-step) * 4 + var(--home-resume-offset));
+  --home-rise: 0px;
+}
+
+.home-page[data-first-entrance]
+  :is(.start-card:focus-visible, .drop-area:focus-within, .where-link:focus-visible) {
+  animation: none;
+}
+
+.import-page .import-file-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+:root:is([data-motion='full'], [data-motion='reduced']) .import-page .import-file-status svg {
+  animation: motion-fade-in var(--motion-duration-fast) var(--motion-ease-out);
+}
+
+@keyframes home-entrance {
+  from {
+    opacity: 0;
+    translate: 0 var(--home-rise);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}

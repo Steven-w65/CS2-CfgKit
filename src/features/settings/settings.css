@@ -1,0 +1,329 @@
+.settings-dialog.modal {
+  --settings-inset: 24px;
+  --settings-control: 34px;
+  display: flex;
+  flex-direction: column;
+  width: min(480px, calc(100% - 32px));
+  height: min(726px, 85dvh);
+  max-height: 85dvh;
+  overflow: clip;
+  padding: 0;
+}
+
+.settings-dialog .modal-heading {
+  flex: none;
+  gap: 8px;
+  margin: 0;
+  padding: 18px var(--settings-inset) 7px;
+}
+
+.settings-dialog .modal-heading h2 {
+  flex: 1;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.settings-dialog .modal-heading svg {
+  width: 16px;
+  height: 16px;
+}
+
+.settings-dialog > .subtle {
+  margin: 0;
+  padding: 0 var(--settings-inset) 8px;
+  font-size: 13px;
+}
+
+.settings-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block: 8px;
+  scrollbar-gutter: stable;
+}
+
+.settings-view {
+  padding: 12px var(--settings-inset) 16px;
+}
+
+.settings-group + .settings-group {
+  margin-top: 11px;
+  padding-top: 11px;
+  border-top: 1px solid var(--border);
+}
+
+.settings-group h3 {
+  margin-bottom: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-row {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 0;
+  color: var(--foreground);
+  text-align: start;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.settings-row-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.settings-row:has(.settings-row-copy p) {
+  min-height: 56px;
+}
+
+.settings-row-copy p,
+.settings-description {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.settings-row-control {
+  flex-shrink: 0;
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.settings-link {
+  position: relative;
+  z-index: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+}
+
+.settings-link::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0 -6px;
+  border-radius: inherit;
+  background: transparent;
+  content: '';
+  pointer-events: none;
+  transition: background-color var(--motion-duration-fast) var(--motion-ease-standard);
+}
+
+@media (hover: hover) {
+  .settings-link:hover::before {
+    background: var(--hover);
+  }
+}
+
+.settings-link .press-visual > svg {
+  flex: none;
+  color: var(--muted-foreground);
+}
+
+.settings-theme.segmented {
+  height: var(--settings-control);
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0;
+  padding: 2px;
+  border: 1px solid var(--input-border);
+  border-radius: 7px;
+  --motion-rail-bg: var(--surface-elevated);
+  --motion-rail-border: var(--input-border);
+}
+
+.settings-theme.segmented .icon-button {
+  width: 42px;
+  min-height: 0;
+  height: 28px;
+  flex-basis: auto;
+  padding: 0;
+}
+
+.settings-theme .icon-button:focus-visible {
+  z-index: 1;
+}
+
+.settings-choice {
+  --choice-width: 144px;
+  --choice-height: var(--settings-control);
+}
+
+.settings-label-with-help {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.settings-motion-info.icon-button {
+  width: 28px;
+  min-height: 28px;
+  flex: 0 0 28px;
+  color: var(--muted-foreground);
+}
+
+.settings-motion-info:hover,
+.settings-motion-info:focus-visible {
+  color: var(--foreground);
+}
+
+.settings-motion-help.menu-surface {
+  width: min(260px, var(--radix-popover-content-available-width));
+  max-height: var(--radix-popover-content-available-height);
+  overflow: auto;
+  padding: 12px;
+}
+
+.settings-motion-help::before {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  height: var(--menu-gap);
+  content: '';
+}
+
+.settings-motion-help[data-side='top']::before {
+  top: 100%;
+  bottom: auto;
+}
+
+.settings-motion-help dl {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.settings-motion-help dt {
+  font-weight: 600;
+}
+
+.settings-motion-help dd {
+  margin: 2px 0 0;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.settings-dialog .switch {
+  width: 36px;
+  vertical-align: middle;
+}
+
+.settings-dialog .switch::before {
+  position: absolute;
+  inset: -9px -4px;
+  content: '';
+}
+
+.settings-dialog .switch[data-state='checked'] span {
+  transform: translateX(16px);
+}
+
+.settings-danger.button {
+  min-width: 70px;
+  min-height: var(--settings-control);
+  color: var(--destructive);
+}
+
+:root[data-theme='dark'] .settings-danger.button {
+  color: color-mix(in srgb, var(--destructive) 72%, var(--foreground));
+}
+
+.settings-dialog > .motion-panel {
+  flex: none;
+}
+
+.settings-confirmation {
+  padding: 10px var(--settings-inset) 16px;
+  border-top: 1px solid var(--border);
+}
+
+.settings-confirmation p {
+  max-height: min(22dvh, 180px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  color: var(--secondary-foreground);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.settings-license,
+.settings-snapshot-meta {
+  margin: 0;
+  padding: 0 0 8px;
+  font-size: 13px;
+}
+
+.settings-license {
+  padding-bottom: 9px;
+  padding-top: 4px;
+}
+
+.settings-snapshot-meta .settings-row {
+  min-height: 32px;
+  font-size: 13px;
+}
+
+.settings-commit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 2px 7px;
+  padding: 6px 0;
+}
+
+.settings-commit code {
+  grid-column: 1;
+  color: var(--muted-foreground);
+  overflow-wrap: anywhere;
+  user-select: text;
+}
+
+.settings-commit button {
+  grid-area: 1 / 2 / span 2;
+}
+
+@media (max-height: 360px) {
+  .settings-dialog > .subtle {
+    flex: none;
+    overflow: clip;
+    min-block-size: 0;
+  }
+  :root[data-motion='full'] .settings-dialog > .subtle {
+    interpolate-size: allow-keywords;
+    transition:
+      block-size var(--motion-duration-smooth) var(--motion-ease-out),
+      padding-bottom var(--motion-duration-smooth) var(--motion-ease-out);
+  }
+  .settings-dialog:has(> .motion-panel[data-state='open']) > .subtle {
+    block-size: 0;
+    padding-bottom: 0;
+  }
+  .settings-confirmation {
+    padding-block: 8px;
+  }
+}
+@media (max-width: 440px) {
+  .settings-dialog.modal {
+    --settings-inset: 17px;
+  }
+}
+
+@media (max-width: 350px) {
+  .settings-choice {
+    --choice-width: 125px;
+  }
+
+  .settings-theme.segmented .icon-button {
+    width: 36px;
+  }
+}

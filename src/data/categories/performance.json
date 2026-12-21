@@ -1,0 +1,337 @@
+{
+  "label": {
+    "en": "Network & performance",
+    "zh": "网络与性能"
+  },
+  "desc": {
+    "en": "Manage bandwidth, frame limits, and telemetry.",
+    "zh": "管理网络带宽、帧率上限和遥测。"
+  },
+  "heading": "Performance & Network",
+  "sections": {
+    "frame-rate-limits": {
+      "label": {
+        "en": "Frame rate limits",
+        "zh": "帧率限制"
+      }
+    },
+    "network-connection": {
+      "label": {
+        "en": "Network connection",
+        "zh": "网络连接"
+      }
+    },
+    "telemetry": {
+      "label": {
+        "en": "Telemetry",
+        "zh": "遥测显示"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "fps_max",
+      "label": {
+        "en": "In-game FPS cap",
+        "zh": "游戏帧率上限"
+      },
+      "type": "number",
+      "defaultValue": "400",
+      "description": {
+        "en": "Set to 0 for unlimited FPS.",
+        "zh": "设为 0 表示不限制帧率。"
+      },
+      "section": "frame-rate-limits",
+      "core": true,
+      "unit": "FPS",
+      "zeroLabel": {
+        "en": "Unlimited",
+        "zh": "不限"
+      },
+      "suggested": true
+    },
+    {
+      "name": "fps_max_ui",
+      "label": {
+        "en": "Menu FPS cap",
+        "zh": "菜单帧率上限"
+      },
+      "type": "number",
+      "defaultValue": "200",
+      "description": {
+        "en": "Set to 0 for unlimited FPS.",
+        "zh": "设为 0 表示不限制帧率。"
+      },
+      "section": "frame-rate-limits",
+      "core": true,
+      "unit": "FPS",
+      "zeroLabel": {
+        "en": "Unlimited",
+        "zh": "不限"
+      },
+      "storageKeys": ["fps_max_ui$2"]
+    },
+    {
+      "name": "rate",
+      "label": {
+        "en": "Game bandwidth (bytes/s)",
+        "zh": "游戏带宽（字节/秒）"
+      },
+      "type": "range",
+      "defaultValue": "786432",
+      "min": 98304,
+      "max": 1000000,
+      "step": 1,
+      "section": "network-connection",
+      "core": true
+    },
+    {
+      "name": "mm_dedicated_search_maxping",
+      "label": {
+        "en": "Maximum matchmaking ping (ms)",
+        "zh": "最大匹配延迟（毫秒）"
+      },
+      "type": "range",
+      "defaultValue": "150",
+      "min": 25,
+      "max": 350,
+      "step": 1,
+      "section": "network-connection",
+      "core": true,
+      "unit": "ms"
+    },
+    {
+      "name": "cl_net_buffer_ticks",
+      "label": {
+        "en": "Network buffering",
+        "zh": "网络缓冲"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "network-connection",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "None",
+            "zh": "无"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "1 tick",
+            "zh": "1 刻"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "2 ticks",
+            "zh": "2 刻"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_hud_telemetry_frametime_show",
+      "label": {
+        "en": "Frame time display",
+        "zh": "帧时间显示"
+      },
+      "type": "enum",
+      "defaultValue": "1",
+      "section": "telemetry",
+      "core": true,
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Never",
+            "zh": "从不"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "When poor",
+            "zh": "异常时"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Always",
+            "zh": "始终"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_hud_telemetry_ping_show",
+      "label": {
+        "en": "Ping display",
+        "zh": "延迟显示"
+      },
+      "type": "enum",
+      "defaultValue": "1",
+      "section": "telemetry",
+      "core": true,
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Never",
+            "zh": "从不"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "When poor",
+            "zh": "异常时"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Always",
+            "zh": "始终"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_hud_telemetry_net_misdelivery_show",
+      "label": {
+        "en": "Network anomaly indicator",
+        "zh": "网络异常提示"
+      },
+      "type": "enum",
+      "defaultValue": "1",
+      "section": "telemetry",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Never",
+            "zh": "从不"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "When poor",
+            "zh": "异常时"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Always",
+            "zh": "始终"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_hud_telemetry_net_quality_graph_show",
+      "label": {
+        "en": "Network quality graph",
+        "zh": "网络质量图表"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "telemetry",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Never",
+            "zh": "从不"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "When poor",
+            "zh": "异常时"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Always",
+            "zh": "始终"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_hud_telemetry_net_detailed",
+      "label": {
+        "en": "Detailed network telemetry",
+        "zh": "详细网络遥测"
+      },
+      "type": "enum",
+      "defaultValue": "0",
+      "section": "telemetry",
+      "options": [
+        {
+          "value": "0",
+          "label": {
+            "en": "Never",
+            "zh": "从不"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "When poor",
+            "zh": "异常时"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "en": "Always",
+            "zh": "始终"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cl_hud_telemetry_frametime_poor",
+      "label": {
+        "en": "Poor frame time threshold (ms)",
+        "zh": "帧时间异常阈值（毫秒）"
+      },
+      "type": "range",
+      "defaultValue": "100",
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "section": "telemetry"
+    },
+    {
+      "name": "cl_hud_telemetry_ping_poor",
+      "label": {
+        "en": "Poor ping threshold (ms)",
+        "zh": "延迟异常阈值（毫秒）"
+      },
+      "type": "number",
+      "defaultValue": "100",
+      "section": "telemetry"
+    },
+    {
+      "name": "cl_hud_telemetry_net_misdelivery_poor",
+      "label": {
+        "en": "Poor delivery threshold (%)",
+        "zh": "数据传输异常阈值（%）"
+      },
+      "type": "number",
+      "defaultValue": "2",
+      "section": "telemetry"
+    }
+  ]
+}

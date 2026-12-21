@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A private, local-first Counter-Strike 2 configuration converter and visual editor."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%cfgkit.svg" />
+    <title>CfgKit — CS2 Configuration</title>
+    <script>
+      try {
+        const p = JSON.parse(localStorage.getItem('cfgkit-preferences') || '{}') || {}
+        const motion = p.motionPreference
+        document.documentElement.dataset.motion =
+          motion === 'full' || motion === 'reduced' || motion === 'off'
+            ? motion
+            : matchMedia('(prefers-reduced-motion: reduce)').matches
+              ? 'reduced'
+              : 'full'
+        document.documentElement.dataset.theme =
+          p.theme === 'dark' ||
+          (p.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+            ? 'dark'
+            : 'light'
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

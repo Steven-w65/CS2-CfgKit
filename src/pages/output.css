@@ -1,0 +1,695 @@
+.page-wide.cfg-full-preview {
+  display: flex;
+  flex-direction: column;
+  width: min(100% - 48px, 1264px);
+  min-height: min(900px, calc(100dvh - 56px));
+}
+
+.cfg-full-preview > .back-link,
+.cfg-export-page > .back-link {
+  align-self: flex-start;
+}
+
+.cfg-code-viewer {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.cfg-full-preview > .cfg-code-viewer {
+  flex: 1 1 auto;
+  min-height: 230px;
+  max-height: calc(100dvh - 225px);
+}
+.cfg-code-viewer .code-view {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  max-height: none;
+}
+.cfg-code-viewer .code-line:hover {
+  background: var(--hover);
+}
+.cfg-code-viewer .code-line.cfg-line-followed {
+  background-color: color-mix(in srgb, var(--foreground) 15%, transparent);
+}
+.cfg-code-number {
+  color: color-mix(in srgb, var(--code-value) 55%, var(--foreground));
+}
+.cfg-code-viewer .cfg-code-wrap .code-line {
+  min-width: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.cfg-code-viewer .cfg-code-wrap .line-number {
+  top: 0;
+}
+.cfg-code-viewer mark {
+  color: inherit;
+  background: color-mix(in srgb, var(--warning) 20%, var(--surface));
+  border-radius: 2px;
+}
+.cfg-code-viewer mark[aria-current='true'] {
+  background: color-mix(in srgb, var(--warning) 38%, var(--surface));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--warning) 80%, var(--surface));
+}
+.cfg-code-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+  min-height: 44px;
+  flex-shrink: 0;
+  padding: 4px 10px;
+  background: var(--sidebar);
+  border-bottom: 1px solid var(--border);
+}
+.cfg-toolbar-title,
+.cfg-toolbar-actions,
+.cfg-source-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cfg-toolbar-title {
+  margin-right: auto;
+  min-width: 0;
+}
+.cfg-toolbar-title strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.cfg-toolbar-title .subtle,
+.cfg-search-count {
+  font-size: 12px;
+  white-space: nowrap;
+}
+.cfg-code-controls .icon-button {
+  display: inline-grid;
+  place-items: center;
+  min-width: 30px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+}
+.cfg-code-controls .icon-button[aria-pressed='true'] {
+  color: var(--foreground);
+  background: var(--active);
+}
+.cfg-source-search {
+  gap: 2px;
+}
+.cfg-source-search .search-field {
+  margin-right: 4px;
+  height: 30px;
+  width: min(28vw, 230px);
+}
+.cfg-source-search input::-webkit-search-cancel-button {
+  appearance: none;
+}
+.cfg-search-count {
+  text-align: right;
+}
+.cfg-dock {
+  position: relative;
+  flex: 0 0 auto;
+  min-width: 0;
+  border-top: 1px solid var(--border);
+  background: var(--sidebar);
+}
+.cfg-dock-panel {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 0;
+  visibility: hidden;
+}
+.cfg-dock-panel[data-open='true'] {
+  height: var(--cfg-dock-drag-height, var(--cfg-dock-height));
+  visibility: visible;
+}
+html[data-motion='full'] .cfg-dock-panel:not([data-resizing]) {
+  transition:
+    height var(--motion-duration-normal) var(--motion-ease-in-out),
+    visibility 0s linear var(--motion-duration-normal);
+}
+html[data-motion='full'] .cfg-dock-panel[data-open='true']:not([data-resizing]) {
+  transition:
+    height var(--motion-duration-smooth) var(--motion-ease-out),
+    visibility 0s;
+}
+.cfg-dock-clip {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: clip;
+  content-visibility: hidden;
+}
+.cfg-dock-panel[data-open='true'] .cfg-dock-clip {
+  content-visibility: visible;
+}
+html[data-motion='full'] .cfg-dock-panel[data-open='false'] .cfg-dock-clip {
+  transition: content-visibility var(--motion-duration-normal) allow-discrete;
+}
+.cfg-dock-panel .cfg-code-viewer {
+  flex: 1 1 auto;
+  border: 0;
+  border-radius: 0;
+  container: cfg-source / inline-size;
+}
+/* Dock tools keep their own line when space is tight. The fold owns the
+   complete search row, including its gap and room for focus outlines. */
+.cfg-dock-panel .cfg-code-controls {
+  padding-left: 16px;
+  row-gap: 0;
+}
+.cfg-toolbar-actions {
+  min-height: 35px;
+}
+.cfg-search-panel {
+  flex: 0 0 100%;
+  min-width: 0;
+}
+.cfg-search-panel .cfg-source-search {
+  padding: 4px;
+}
+.cfg-search-panel .search-field {
+  min-width: 0;
+  flex: 1;
+  width: auto;
+}
+.cfg-search-panel .cfg-search-count {
+  min-width: 6em;
+  font-variant-numeric: tabular-nums;
+}
+@container cfg-source (min-width: 900px) {
+  .cfg-toolbar-actions {
+    order: 1;
+  }
+  .cfg-search-panel {
+    flex-basis: 420px;
+    overflow-clip-margin: 4px;
+  }
+  .cfg-search-panel .cfg-source-search {
+    padding-block: 0;
+  }
+}
+
+.cfg-dock-panel :is(.cfg-code-controls, .code-view) {
+  opacity: 0;
+  transition: opacity var(--motion-duration-fast) var(--motion-ease-out);
+}
+.cfg-dock-panel[data-open='true'] :is(.cfg-code-controls, .code-view) {
+  opacity: 1;
+}
+.cfg-resize-handle {
+  z-index: 1;
+  position: absolute;
+  top: -5px;
+  inset-inline: 0;
+  height: 10px;
+  cursor: ns-resize;
+  touch-action: none;
+}
+.cfg-resize-handle::after {
+  content: '';
+  display: block;
+  background: var(--input-border);
+  width: 28px;
+  height: 3px;
+  margin: 3px auto 0;
+  border-radius: 2px;
+  transition: background-color var(--motion-duration-fast) var(--motion-ease-out);
+}
+.cfg-resize-handle:hover::after,
+.cfg-resize-handle:focus-visible::after,
+.cfg-dock-panel[data-resizing] .cfg-resize-handle::after {
+  background: var(--foreground);
+}
+.cfg-dock-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 34px;
+  padding: 2px 16px;
+  gap: 12px;
+  border-top: 1px solid transparent;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+.cfg-dock-panel[data-open='true'] + .cfg-dock-status {
+  border-top-color: var(--border);
+}
+.cfg-dock-status .button {
+  flex: none;
+  min-height: 29px;
+  height: 29px;
+  padding-inline: 8px;
+}
+.cfg-draft-status {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.cfg-draft-status + .cfg-follow-notice {
+  margin-left: 0;
+}
+.cfg-follow-notice {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.page-wide.cfg-export-page {
+  container: cfg-export / inline-size;
+  width: min(100% - 48px, 1080px);
+  padding-top: 32px;
+}
+
+.cfg-export-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.cfg-export-settings {
+  min-width: 0;
+}
+.cfg-export-settings > .export-section,
+.cfg-export-settings > .motion-panel > .export-section {
+  padding: 20px 0 24px;
+}
+.cfg-export-settings > :last-child {
+  padding-bottom: 0;
+}
+.cfg-export-settings > .cfg-export-scope {
+  min-inline-size: 0;
+  border: 0;
+  padding-top: 0;
+}
+.cfg-export-scope legend {
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 620;
+}
+.cfg-export-modes {
+  display: grid;
+  gap: 8px;
+}
+.cfg-export-modes > label {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  min-height: 58px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-duration-normal) var(--motion-ease-out),
+    border-color var(--motion-duration-normal) var(--motion-ease-out);
+}
+.cfg-export-modes > label:hover {
+  border-color: var(--input-border);
+}
+.cfg-export-modes > label:has(input:checked) {
+  border-color: var(--input-border);
+  background: var(--sidebar);
+}
+.cfg-scope-radio {
+  display: inline-grid;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+}
+.cfg-scope-radio > * {
+  grid-area: 1 / 1;
+}
+.cfg-scope-radio input {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.cfg-scope-indicator {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--input-border);
+  border-radius: 50%;
+  pointer-events: none;
+  transition: border-color var(--motion-duration-normal) var(--motion-ease-standard);
+}
+.cfg-scope-indicator::after {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0;
+  content: '';
+  transition: opacity var(--motion-duration-normal) var(--motion-ease-standard);
+}
+:root[data-motion='full'] .cfg-scope-indicator::after {
+  scale: 0.8;
+  transition-property: opacity, scale;
+}
+.cfg-scope-radio input:checked + .cfg-scope-indicator {
+  border-color: currentColor;
+}
+.cfg-scope-radio input:checked + .cfg-scope-indicator::after {
+  opacity: 1;
+}
+:root[data-motion='full'] .cfg-scope-radio input:checked + .cfg-scope-indicator::after {
+  scale: 1;
+}
+@media (forced-colors: active) {
+  .cfg-scope-radio input {
+    opacity: 1;
+  }
+  .cfg-scope-indicator {
+    display: none;
+  }
+}
+.cfg-export-modes strong,
+.cfg-export-modes .subtle {
+  display: block;
+}
+.cfg-export-modes .subtle {
+  font-size: 12px;
+}
+.cfg-overwrite-warning {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cfg-export-summary {
+  display: grid;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--sidebar);
+}
+.cfg-export-summary > :not(:first-child, .motion-panel),
+.cfg-export-summary > .motion-panel > * {
+  margin-top: 13px;
+}
+.cfg-export-summary h2 {
+  font-size: 16px;
+  font-weight: 650;
+}
+.cfg-summary-primary,
+.cfg-report-overview {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+}
+.cfg-summary-primary > div,
+.cfg-report-overview > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+.cfg-summary-primary dt,
+.cfg-report-overview dt {
+  color: var(--muted-foreground);
+}
+.cfg-summary-primary dd,
+.cfg-report-overview dd {
+  font-variant-numeric: tabular-nums;
+  font-weight: 590;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.cfg-summary-file {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+.cfg-summary-file > svg {
+  margin-top: 2px;
+  flex: none;
+}
+.cfg-summary-file > div {
+  min-width: 0;
+}
+.cfg-summary-file code,
+.cfg-summary-file .subtle {
+  display: block;
+}
+.cfg-summary-file code {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cfg-summary-file .subtle {
+  font-size: 12px;
+}
+.cfg-export-summary .cfg-report-trigger {
+  justify-content: space-between;
+  min-height: 34px;
+  padding-inline: 0;
+}
+.cfg-export-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding-top: 11px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+}
+.cfg-export-note > svg,
+.cfg-download-feedback [role='status'] svg {
+  flex: none;
+  margin-top: 2px;
+}
+.cfg-panel-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.cfg-panel-actions > .button {
+  justify-content: center;
+  min-width: 0;
+  height: 36px;
+  padding-inline: 6px;
+}
+.cfg-panel-actions > .button-primary {
+  grid-column: 1 / -1;
+  height: 40px;
+}
+.cfg-load-help {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 10px 2px 0;
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+.cfg-load-help:hover {
+  color: var(--foreground);
+  text-decoration: underline;
+}
+
+.cfg-export-selection .list-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+:is(.cfg-selection-category, .cfg-report-breakdown, .cfg-source-backups) > summary {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+}
+.cfg-selection-category > summary::-webkit-details-marker {
+  display: none;
+}
+:is(.cfg-selection-category, .cfg-report-breakdown, .cfg-source-backups) > summary svg {
+  flex: none;
+}
+.cfg-export-selection .search-field {
+  flex: 1 1 110px;
+}
+.cfg-export-selection .list-heading > span {
+  white-space: nowrap;
+}
+.cfg-export-selection input:indeterminate + .check-indicator {
+  color: var(--primary-foreground);
+  border-color: var(--primary);
+  background: var(--primary);
+}
+.cfg-export-selection input:indeterminate + .check-indicator svg {
+  opacity: 1;
+}
+.cfg-selection-empty {
+  padding: 8px 12px;
+}
+.cfg-filename-control {
+  border: 1px solid var(--input-border);
+  border-radius: 7px;
+}
+.cfg-filename-control input {
+  min-height: 36px;
+  padding-inline: 10px;
+}
+.cfg-filename-control > span {
+  flex: none;
+  padding-right: 10px;
+  color: var(--muted-foreground);
+  font-family: monospace;
+}
+.cfg-export-advanced > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin-bottom: 4px;
+  color: var(--foreground);
+  font-weight: 580;
+  list-style: none;
+}
+.cfg-export-advanced > summary::-webkit-details-marker {
+  display: none;
+}
+.cfg-dock-panel[data-open='true'] .cfg-dock-chevron {
+  rotate: 180deg;
+}
+@starting-style {
+  .cfg-dock-panel[data-open='true'] .cfg-dock-chevron {
+    rotate: 0deg;
+  }
+}
+.modal.cfg-export-report {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(700px, calc(100% - 28px));
+  max-height: 80dvh;
+  padding: 24px;
+  overflow: hidden;
+}
+.cfg-report-content {
+  overflow: auto;
+  min-width: 0;
+}
+.cfg-export-report .dialog-actions {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.cfg-report-overview {
+  padding: 5px 0 12px;
+}
+.cfg-report-breakdown {
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+.cfg-source-backups {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+.cfg-report-content .filters > .choice-select {
+  min-width: 0;
+  max-width: min(230px, 100%);
+}
+.cfg-download-feedback {
+  display: grid;
+  gap: 3px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.cfg-download-feedback [role='status'] {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.cfg-download-feedback [role='status'] svg {
+  color: var(--success);
+}
+.cfg-download-feedback > .button {
+  justify-self: start;
+  padding-inline: 0;
+  min-height: 30px;
+}
+
+@container cfg-export (width >= 880px) {
+  .cfg-export-grid {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    max-width: none;
+  }
+  .cfg-export-confirmation[data-sticky] {
+    position: sticky;
+    top: var(--cfg-export-sticky-top, 24px);
+  }
+}
+@container cfg-export (width >= 1000px) {
+  .cfg-export-grid {
+    grid-template-columns: minmax(0, 1fr) 336px;
+    gap: 32px;
+  }
+}
+@container cfg-export (width < 880px) {
+  .cfg-export-page > .page-heading {
+    max-width: 760px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-wide.cfg-export-page,
+  .page-wide.cfg-full-preview {
+    width: calc(100% - 32px);
+  }
+  .modal.cfg-export-report {
+    padding: 16px;
+  }
+  .cfg-report-content .report-table {
+    table-layout: fixed;
+  }
+  .cfg-report-content .report-table th,
+  .cfg-report-content .report-table td {
+    min-width: 0;
+    padding: 6px 4px;
+    white-space: normal;
+  }
+  .cfg-full-preview > .cfg-code-viewer {
+    max-height: calc(100dvh - 260px);
+  }
+  .cfg-toolbar-title {
+    flex-wrap: wrap;
+  }
+  .cfg-source-search {
+    flex: 1 1 215px;
+  }
+  .cfg-source-search .search-field {
+    flex: 1 1 auto;
+    width: auto;
+  }
+  .cfg-dock-panel .cfg-code-controls {
+    padding-inline: 8px;
+  }
+  .cfg-dock-status {
+    padding-inline: 8px;
+    gap: 5px;
+  }
+}
+
+.cfg-binding-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.cfg-binding-link:focus-visible {
+  outline-offset: -2px;
+}

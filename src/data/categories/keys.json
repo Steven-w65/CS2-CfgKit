@@ -1,0 +1,2047 @@
+{
+  "label": {
+    "en": "Keyboard & mouse",
+    "zh": "键盘与鼠标"
+  },
+  "desc": {
+    "en": "Customize actions and inspect your physical bindings.",
+    "zh": "编辑游戏操作和实体按键绑定。"
+  },
+  "heading": "Key Bindings",
+  "sections": {
+    "input": {
+      "label": {
+        "en": "Input",
+        "zh": "输入"
+      }
+    }
+  },
+  "parameters": [],
+  "defaults": [
+    ["ESCAPE", "cancelselect"],
+    ["`", "toggleconsole"],
+    ["TAB", "+showscores"],
+    ["SPACE", "+jump"],
+    [",", "buyammo1"],
+    [".", "buyammo2"],
+    ["0", "slot10"],
+    ["1", "slot1"],
+    ["2", "slot2"],
+    ["3", "slot3"],
+    ["4", "slot4"],
+    ["5", "slot5"],
+    ["6", "slot6"],
+    ["7", "slot7"],
+    ["8", "slot8"],
+    ["9", "slot9"],
+    ["a", "+left"],
+    ["b", "buymenu"],
+    ["c", "+radialradio"],
+    ["d", "+right"],
+    ["e", "+use"],
+    ["f", "+lookatweapon"],
+    ["g", "drop"],
+    ["h", "switchhands"],
+    ["i", "show_loadout_toggle"],
+    ["m", "teammenu"],
+    ["q", "lastinv"],
+    ["r", "+reload"],
+    ["s", "+back"],
+    ["t", "+spray_menu"],
+    ["u", "messagemode2"],
+    ["v", "+radialradio2"],
+    ["w", "+forward"],
+    ["x", "slot12"],
+    ["y", "messagemode"],
+    ["z", "radio"],
+    ["CTRL", "+duck"],
+    ["SHIFT", "+sprint"],
+    ["F3", "autobuy"],
+    ["F4", "rebuy"],
+    ["F5", "jpeg"],
+    ["F6", "save quick"],
+    ["F7", "load quick"],
+    ["F10", "cs_quit_prompt"],
+    ["MWHEELDOWN", "invnext"],
+    ["MWHEELUP", "invprev"],
+    ["MOUSE1", "+attack"],
+    ["MOUSE2", "+attack2"],
+    ["MOUSE3", "player_ping"],
+    ["MOUSE4", "+voicerecord"],
+    ["DEL", "sellbackall"]
+  ],
+  "groups": {
+    "movement": {
+      "en": "Movement",
+      "zh": "移动"
+    },
+    "weapons": {
+      "en": "Weapons",
+      "zh": "武器"
+    },
+    "grenades": {
+      "en": "Grenades",
+      "zh": "投掷物"
+    },
+    "interaction": {
+      "en": "Interaction",
+      "zh": "交互"
+    },
+    "communication": {
+      "en": "Communication",
+      "zh": "通信"
+    },
+    "interface": {
+      "en": "Interface",
+      "zh": "界面"
+    },
+    "buy": {
+      "en": "Quick buy",
+      "zh": "快捷购买"
+    },
+    "custom": {
+      "en": "Custom bindings",
+      "zh": "自定义绑定"
+    }
+  },
+  "actions": [
+    {
+      "group": "movement",
+      "command": "+forward",
+      "label": {
+        "en": "Move forward",
+        "zh": "向前移动"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "movement",
+      "command": "+back",
+      "label": {
+        "en": "Move back",
+        "zh": "向后移动"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "movement",
+      "command": "+left",
+      "label": {
+        "en": "Move left",
+        "zh": "向左移动"
+      },
+      "aliases": ["+moveleft"],
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "movement",
+      "command": "+right",
+      "label": {
+        "en": "Move right",
+        "zh": "向右移动"
+      },
+      "aliases": ["+moveright"],
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "movement",
+      "command": "+jump",
+      "label": {
+        "en": "Jump",
+        "zh": "跳跃"
+      },
+      "requiredForOverwrite": true,
+      "suggested": true
+    },
+    {
+      "group": "movement",
+      "command": "+sprint",
+      "label": {
+        "en": "Walk",
+        "zh": "静步"
+      },
+      "aliases": ["+speed"],
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "movement",
+      "command": "+duck",
+      "label": {
+        "en": "Crouch",
+        "zh": "下蹲"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "weapons",
+      "command": "+attack",
+      "label": {
+        "en": "Fire",
+        "zh": "开火"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "weapons",
+      "command": "+attack2",
+      "label": {
+        "en": "Secondary fire",
+        "zh": "辅助开火"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "weapons",
+      "command": "+reload",
+      "label": {
+        "en": "Reload",
+        "zh": "装填弹药"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "weapons",
+      "command": "lastinv",
+      "label": {
+        "en": "Last weapon",
+        "zh": "上一件武器"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "invnext",
+      "label": {
+        "en": "Next item",
+        "zh": "切换下一物品"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "invprev",
+      "label": {
+        "en": "Previous item",
+        "zh": "切换上一物品"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "slot1",
+      "label": {
+        "en": "Primary weapon",
+        "zh": "主武器"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "slot2",
+      "label": {
+        "en": "Secondary weapon",
+        "zh": "副武器"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "slot3",
+      "label": {
+        "en": "Melee weapon",
+        "zh": "近战武器"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "slot5",
+      "label": {
+        "en": "Bomb",
+        "zh": "炸弹"
+      }
+    },
+    {
+      "group": "grenades",
+      "command": "slot6",
+      "label": {
+        "en": "HE grenade",
+        "zh": "高爆手雷"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "switchhands",
+      "label": {
+        "en": "Switch hands",
+        "zh": "切换持枪手"
+      }
+    },
+    {
+      "group": "grenades",
+      "command": "slot4",
+      "label": {
+        "en": "Cycle grenades",
+        "zh": "切换投掷物"
+      }
+    },
+    {
+      "group": "grenades",
+      "command": "slot7",
+      "label": {
+        "en": "Flashbang",
+        "zh": "闪光弹"
+      }
+    },
+    {
+      "group": "grenades",
+      "command": "slot8",
+      "label": {
+        "en": "Smoke grenade",
+        "zh": "烟雾弹"
+      }
+    },
+    {
+      "group": "grenades",
+      "command": "slot9",
+      "label": {
+        "en": "Decoy grenade",
+        "zh": "诱饵弹"
+      }
+    },
+    {
+      "group": "grenades",
+      "command": "slot10",
+      "label": {
+        "en": "Molotov / incendiary",
+        "zh": "燃烧瓶 / 燃烧弹"
+      }
+    },
+    {
+      "group": "weapons",
+      "command": "slot11",
+      "label": {
+        "en": "Zeus x27",
+        "zh": "电击枪"
+      }
+    },
+    {
+      "group": "interaction",
+      "command": "+use",
+      "label": {
+        "en": "Use",
+        "zh": "使用"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "interaction",
+      "command": "drop",
+      "label": {
+        "en": "Drop",
+        "zh": "丢弃"
+      }
+    },
+    {
+      "group": "interaction",
+      "command": "+lookatweapon",
+      "label": {
+        "en": "Inspect weapon",
+        "zh": "检视武器"
+      }
+    },
+    {
+      "group": "interaction",
+      "command": "slot12",
+      "label": {
+        "en": "Healthshot",
+        "zh": "医疗注射器"
+      }
+    },
+    {
+      "group": "interaction",
+      "command": "+spray_menu",
+      "label": {
+        "en": "Graffiti menu",
+        "zh": "涂鸦菜单"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "+voicerecord",
+      "label": {
+        "en": "Push to talk",
+        "zh": "按键通话"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "player_ping",
+      "label": {
+        "en": "Player ping",
+        "zh": "标记位置"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "messagemode",
+      "label": {
+        "en": "All chat",
+        "zh": "全体聊天"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "messagemode2",
+      "label": {
+        "en": "Team chat",
+        "zh": "队伍聊天"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "radio",
+      "label": {
+        "en": "Radio messages",
+        "zh": "无线电消息"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "+radialradio",
+      "label": {
+        "en": "Radio wheel 1",
+        "zh": "无线电轮盘 1"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "+radialradio2",
+      "label": {
+        "en": "Radio wheel 2",
+        "zh": "无线电轮盘 2"
+      }
+    },
+    {
+      "group": "communication",
+      "command": "+radialradio3",
+      "label": {
+        "en": "Radio wheel 3",
+        "zh": "无线电轮盘 3"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "+showscores",
+      "label": {
+        "en": "Scoreboard",
+        "zh": "计分板"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "toggleconsole",
+      "label": {
+        "en": "Developer console",
+        "zh": "开发者控制台"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "interface",
+      "command": "teammenu",
+      "label": {
+        "en": "Team selection",
+        "zh": "选择队伍"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "show_loadout_toggle",
+      "label": {
+        "en": "Toggle loadout",
+        "zh": "切换装备栏"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "cancelselect",
+      "label": {
+        "en": "Cancel selection",
+        "zh": "取消选择"
+      },
+      "requiredForOverwrite": true
+    },
+    {
+      "group": "interface",
+      "command": "jpeg",
+      "label": {
+        "en": "Screenshot",
+        "zh": "截图"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "save quick",
+      "label": {
+        "en": "Quick save",
+        "zh": "快速保存"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "load quick",
+      "label": {
+        "en": "Quick load",
+        "zh": "快速载入"
+      }
+    },
+    {
+      "group": "interface",
+      "command": "cs_quit_prompt",
+      "label": {
+        "en": "Quit prompt",
+        "zh": "退出提示"
+      }
+    },
+    {
+      "group": "buy",
+      "command": "buymenu",
+      "label": {
+        "en": "Buy menu",
+        "zh": "购买菜单"
+      }
+    },
+    {
+      "group": "buy",
+      "command": "autobuy",
+      "label": {
+        "en": "Auto buy",
+        "zh": "自动购买"
+      }
+    },
+    {
+      "group": "buy",
+      "command": "rebuy",
+      "label": {
+        "en": "Rebuy",
+        "zh": "再次购买"
+      }
+    },
+    {
+      "group": "buy",
+      "command": "buyammo1",
+      "label": {
+        "en": "Buy primary ammo",
+        "zh": "购买主武器弹药"
+      }
+    },
+    {
+      "group": "buy",
+      "command": "buyammo2",
+      "label": {
+        "en": "Buy secondary ammo",
+        "zh": "购买副武器弹药"
+      }
+    },
+    {
+      "group": "buy",
+      "command": "sellbackall",
+      "label": {
+        "en": "Refund purchases",
+        "zh": "退还购买物品"
+      }
+    }
+  ],
+  "editorDescription": {
+    "en": "Customize game actions and key bindings.",
+    "zh": "自定义游戏操作与按键绑定。"
+  },
+  "inputGroups": {
+    "commonKeys": {
+      "en": "Common keys",
+      "zh": "常用按键"
+    },
+    "mainKeys": {
+      "en": "Main keys",
+      "zh": "主键区"
+    },
+    "functionKeys": {
+      "en": "Function keys",
+      "zh": "功能键"
+    },
+    "modifierKeys": {
+      "en": "Modifiers",
+      "zh": "修饰键"
+    },
+    "editKeys": {
+      "en": "Navigation and editing",
+      "zh": "编辑与导航"
+    },
+    "arrows": {
+      "en": "Arrow keys",
+      "zh": "方向键"
+    },
+    "keypad": {
+      "en": "Numpad",
+      "zh": "数字键区"
+    },
+    "mouse": {
+      "en": "Mouse",
+      "zh": "鼠标"
+    }
+  },
+  "inputs": [
+    {
+      "key": "a",
+      "label": "A",
+      "code": "KeyA",
+      "scan": 4,
+      "group": "mainKeys"
+    },
+    {
+      "key": "b",
+      "label": "B",
+      "code": "KeyB",
+      "scan": 5,
+      "group": "mainKeys"
+    },
+    {
+      "key": "c",
+      "label": "C",
+      "code": "KeyC",
+      "scan": 6,
+      "group": "mainKeys"
+    },
+    {
+      "key": "d",
+      "label": "D",
+      "code": "KeyD",
+      "scan": 7,
+      "group": "mainKeys"
+    },
+    {
+      "key": "e",
+      "label": "E",
+      "code": "KeyE",
+      "scan": 8,
+      "group": "mainKeys"
+    },
+    {
+      "key": "f",
+      "label": "F",
+      "code": "KeyF",
+      "scan": 9,
+      "group": "mainKeys"
+    },
+    {
+      "key": "g",
+      "label": "G",
+      "code": "KeyG",
+      "scan": 10,
+      "group": "mainKeys"
+    },
+    {
+      "key": "h",
+      "label": "H",
+      "code": "KeyH",
+      "scan": 11,
+      "group": "mainKeys"
+    },
+    {
+      "key": "i",
+      "label": "I",
+      "code": "KeyI",
+      "scan": 12,
+      "group": "mainKeys"
+    },
+    {
+      "key": "j",
+      "label": "J",
+      "code": "KeyJ",
+      "scan": 13,
+      "group": "mainKeys"
+    },
+    {
+      "key": "k",
+      "label": "K",
+      "code": "KeyK",
+      "scan": 14,
+      "group": "mainKeys"
+    },
+    {
+      "key": "l",
+      "label": "L",
+      "code": "KeyL",
+      "scan": 15,
+      "group": "mainKeys"
+    },
+    {
+      "key": "m",
+      "label": "M",
+      "code": "KeyM",
+      "scan": 16,
+      "group": "mainKeys"
+    },
+    {
+      "key": "n",
+      "label": "N",
+      "code": "KeyN",
+      "scan": 17,
+      "group": "mainKeys"
+    },
+    {
+      "key": "o",
+      "label": "O",
+      "code": "KeyO",
+      "scan": 18,
+      "group": "mainKeys"
+    },
+    {
+      "key": "p",
+      "label": "P",
+      "code": "KeyP",
+      "scan": 19,
+      "group": "mainKeys"
+    },
+    {
+      "key": "q",
+      "label": "Q",
+      "code": "KeyQ",
+      "scan": 20,
+      "group": "mainKeys"
+    },
+    {
+      "key": "r",
+      "label": "R",
+      "code": "KeyR",
+      "scan": 21,
+      "group": "mainKeys"
+    },
+    {
+      "key": "s",
+      "label": "S",
+      "code": "KeyS",
+      "scan": 22,
+      "group": "mainKeys"
+    },
+    {
+      "key": "t",
+      "label": "T",
+      "code": "KeyT",
+      "scan": 23,
+      "group": "mainKeys"
+    },
+    {
+      "key": "u",
+      "label": "U",
+      "code": "KeyU",
+      "scan": 24,
+      "group": "mainKeys"
+    },
+    {
+      "key": "v",
+      "label": "V",
+      "code": "KeyV",
+      "scan": 25,
+      "group": "mainKeys"
+    },
+    {
+      "key": "w",
+      "label": "W",
+      "code": "KeyW",
+      "scan": 26,
+      "group": "mainKeys"
+    },
+    {
+      "key": "x",
+      "label": "X",
+      "code": "KeyX",
+      "scan": 27,
+      "group": "mainKeys"
+    },
+    {
+      "key": "y",
+      "label": "Y",
+      "code": "KeyY",
+      "scan": 28,
+      "group": "mainKeys"
+    },
+    {
+      "key": "z",
+      "label": "Z",
+      "code": "KeyZ",
+      "scan": 29,
+      "group": "mainKeys"
+    },
+    {
+      "key": "1",
+      "label": "1",
+      "code": "Digit1",
+      "scan": 30,
+      "group": "mainKeys"
+    },
+    {
+      "key": "2",
+      "label": "2",
+      "code": "Digit2",
+      "scan": 31,
+      "group": "mainKeys"
+    },
+    {
+      "key": "3",
+      "label": "3",
+      "code": "Digit3",
+      "scan": 32,
+      "group": "mainKeys"
+    },
+    {
+      "key": "4",
+      "label": "4",
+      "code": "Digit4",
+      "scan": 33,
+      "group": "mainKeys"
+    },
+    {
+      "key": "5",
+      "label": "5",
+      "code": "Digit5",
+      "scan": 34,
+      "group": "mainKeys"
+    },
+    {
+      "key": "6",
+      "label": "6",
+      "code": "Digit6",
+      "scan": 35,
+      "group": "mainKeys"
+    },
+    {
+      "key": "7",
+      "label": "7",
+      "code": "Digit7",
+      "scan": 36,
+      "group": "mainKeys"
+    },
+    {
+      "key": "8",
+      "label": "8",
+      "code": "Digit8",
+      "scan": 37,
+      "group": "mainKeys"
+    },
+    {
+      "key": "9",
+      "label": "9",
+      "code": "Digit9",
+      "scan": 38,
+      "group": "mainKeys"
+    },
+    {
+      "key": "0",
+      "label": "0",
+      "code": "Digit0",
+      "scan": 39,
+      "group": "mainKeys"
+    },
+    {
+      "key": "enter",
+      "label": "Enter",
+      "code": "Enter",
+      "scan": 40,
+      "group": "commonKeys",
+      "rank": 7,
+      "zh": "回车"
+    },
+    {
+      "key": "escape",
+      "label": "Esc",
+      "code": "Escape",
+      "scan": 41,
+      "group": "functionKeys",
+      "zh": "退出键"
+    },
+    {
+      "key": "backspace",
+      "label": "Backspace",
+      "code": "Backspace",
+      "scan": 42,
+      "group": "editKeys",
+      "zh": "退格"
+    },
+    {
+      "key": "tab",
+      "label": "Tab",
+      "code": "Tab",
+      "scan": 43,
+      "group": "commonKeys",
+      "rank": 6,
+      "zh": "制表键"
+    },
+    {
+      "key": "space",
+      "label": "Space",
+      "code": "Space",
+      "scan": 44,
+      "group": "commonKeys",
+      "rank": 0,
+      "zh": "空格",
+      "search": ["空格键"]
+    },
+    {
+      "key": "-",
+      "label": "−",
+      "code": "Minus",
+      "scan": 45,
+      "group": "mainKeys"
+    },
+    {
+      "key": "=",
+      "label": "=",
+      "code": "Equal",
+      "scan": 46,
+      "group": "mainKeys"
+    },
+    {
+      "key": "[",
+      "label": "[",
+      "code": "BracketLeft",
+      "scan": 47,
+      "group": "mainKeys"
+    },
+    {
+      "key": "]",
+      "label": "]",
+      "code": "BracketRight",
+      "scan": 48,
+      "group": "mainKeys"
+    },
+    {
+      "key": "\\",
+      "label": "\\",
+      "code": "Backslash",
+      "scan": 49,
+      "group": "mainKeys"
+    },
+    {
+      "key": "semicolon",
+      "label": ";",
+      "code": "Semicolon",
+      "scan": 51,
+      "aliases": [";"],
+      "group": "mainKeys"
+    },
+    {
+      "key": "'",
+      "label": "'",
+      "code": "Quote",
+      "scan": 52,
+      "group": "mainKeys"
+    },
+    {
+      "key": "`",
+      "label": "`",
+      "code": "Backquote",
+      "scan": 53,
+      "group": "mainKeys"
+    },
+    {
+      "key": ",",
+      "label": ",",
+      "code": "Comma",
+      "scan": 54,
+      "group": "mainKeys"
+    },
+    {
+      "key": ".",
+      "label": ".",
+      "code": "Period",
+      "scan": 55,
+      "group": "mainKeys"
+    },
+    {
+      "key": "/",
+      "label": "/",
+      "code": "Slash",
+      "scan": 56,
+      "group": "mainKeys"
+    },
+    {
+      "key": "capslock",
+      "label": "Caps Lock",
+      "code": "CapsLock",
+      "scan": 57,
+      "group": "commonKeys",
+      "rank": 5,
+      "cap": "Caps",
+      "zh": "大写锁定"
+    },
+    {
+      "key": "f1",
+      "label": "F1",
+      "code": "F1",
+      "scan": 58,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f2",
+      "label": "F2",
+      "code": "F2",
+      "scan": 59,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f3",
+      "label": "F3",
+      "code": "F3",
+      "scan": 60,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f4",
+      "label": "F4",
+      "code": "F4",
+      "scan": 61,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f5",
+      "label": "F5",
+      "code": "F5",
+      "scan": 62,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f6",
+      "label": "F6",
+      "code": "F6",
+      "scan": 63,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f7",
+      "label": "F7",
+      "code": "F7",
+      "scan": 64,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f8",
+      "label": "F8",
+      "code": "F8",
+      "scan": 65,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f9",
+      "label": "F9",
+      "code": "F9",
+      "scan": 66,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f10",
+      "label": "F10",
+      "code": "F10",
+      "scan": 67,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f11",
+      "label": "F11",
+      "code": "F11",
+      "scan": 68,
+      "group": "functionKeys"
+    },
+    {
+      "key": "f12",
+      "label": "F12",
+      "code": "F12",
+      "scan": 69,
+      "group": "functionKeys"
+    },
+    {
+      "key": "printscreen",
+      "label": "Print Screen",
+      "code": "PrintScreen",
+      "scan": 70,
+      "group": "functionKeys",
+      "cap": "PrtSc",
+      "zh": "截屏"
+    },
+    {
+      "key": "scrolllock",
+      "label": "Scroll Lock",
+      "code": "ScrollLock",
+      "scan": 71,
+      "group": "functionKeys",
+      "cap": "ScrLk",
+      "zh": "滚动锁定"
+    },
+    {
+      "key": "pause",
+      "label": "Pause",
+      "code": "Pause",
+      "scan": 72,
+      "group": "functionKeys",
+      "zh": "暂停"
+    },
+    {
+      "key": "ins",
+      "label": "Insert",
+      "code": "Insert",
+      "scan": 73,
+      "group": "editKeys",
+      "cap": "Ins",
+      "zh": "插入"
+    },
+    {
+      "key": "home",
+      "label": "Home",
+      "code": "Home",
+      "scan": 74,
+      "group": "editKeys",
+      "zh": "行首"
+    },
+    {
+      "key": "pgup",
+      "label": "Page Up",
+      "code": "PageUp",
+      "scan": 75,
+      "group": "editKeys",
+      "cap": "PgUp",
+      "zh": "向上翻页"
+    },
+    {
+      "key": "del",
+      "label": "Delete",
+      "code": "Delete",
+      "scan": 76,
+      "group": "editKeys",
+      "cap": "Del",
+      "zh": "删除"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "code": "End",
+      "scan": 77,
+      "group": "editKeys",
+      "zh": "行末"
+    },
+    {
+      "key": "pgdn",
+      "label": "Page Down",
+      "code": "PageDown",
+      "scan": 78,
+      "group": "editKeys",
+      "cap": "PgDn",
+      "zh": "向下翻页"
+    },
+    {
+      "key": "rightarrow",
+      "label": "→",
+      "code": "ArrowRight",
+      "scan": 79,
+      "group": "arrows",
+      "zh": "右方向键"
+    },
+    {
+      "key": "leftarrow",
+      "label": "←",
+      "code": "ArrowLeft",
+      "scan": 80,
+      "group": "arrows",
+      "zh": "左方向键"
+    },
+    {
+      "key": "downarrow",
+      "label": "↓",
+      "code": "ArrowDown",
+      "scan": 81,
+      "group": "arrows",
+      "zh": "下方向键"
+    },
+    {
+      "key": "uparrow",
+      "label": "↑",
+      "code": "ArrowUp",
+      "scan": 82,
+      "group": "arrows",
+      "zh": "上方向键"
+    },
+    {
+      "key": "numlock",
+      "label": "Num Lock",
+      "code": "NumLock",
+      "scan": 83,
+      "group": "keypad",
+      "cap": "Num",
+      "zh": "数字锁定",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_divide",
+      "label": "Numpad /",
+      "code": "NumpadDivide",
+      "scan": 84,
+      "aliases": ["kp_slash"],
+      "group": "keypad",
+      "zh": "小键盘 /",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_multiply",
+      "label": "Numpad *",
+      "code": "NumpadMultiply",
+      "scan": 85,
+      "group": "keypad",
+      "zh": "小键盘 *",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_minus",
+      "label": "Numpad −",
+      "code": "NumpadSubtract",
+      "scan": 86,
+      "group": "keypad",
+      "zh": "小键盘 −",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_plus",
+      "label": "Numpad +",
+      "code": "NumpadAdd",
+      "scan": 87,
+      "group": "keypad",
+      "zh": "小键盘 +",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_enter",
+      "label": "Numpad Enter",
+      "code": "NumpadEnter",
+      "scan": 88,
+      "group": "keypad",
+      "zh": "小键盘回车",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_1",
+      "label": "Numpad 1",
+      "code": "Numpad1",
+      "scan": 89,
+      "group": "keypad",
+      "zh": "小键盘 1",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_2",
+      "label": "Numpad 2",
+      "code": "Numpad2",
+      "scan": 90,
+      "group": "keypad",
+      "zh": "小键盘 2",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_3",
+      "label": "Numpad 3",
+      "code": "Numpad3",
+      "scan": 91,
+      "group": "keypad",
+      "zh": "小键盘 3",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_4",
+      "label": "Numpad 4",
+      "code": "Numpad4",
+      "scan": 92,
+      "group": "keypad",
+      "zh": "小键盘 4",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_5",
+      "label": "Numpad 5",
+      "code": "Numpad5",
+      "scan": 93,
+      "group": "keypad",
+      "zh": "小键盘 5",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_6",
+      "label": "Numpad 6",
+      "code": "Numpad6",
+      "scan": 94,
+      "group": "keypad",
+      "zh": "小键盘 6",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_7",
+      "label": "Numpad 7",
+      "code": "Numpad7",
+      "scan": 95,
+      "group": "keypad",
+      "zh": "小键盘 7",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_8",
+      "label": "Numpad 8",
+      "code": "Numpad8",
+      "scan": 96,
+      "group": "keypad",
+      "zh": "小键盘 8",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_9",
+      "label": "Numpad 9",
+      "code": "Numpad9",
+      "scan": 97,
+      "group": "keypad",
+      "zh": "小键盘 9",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_0",
+      "label": "Numpad 0",
+      "code": "Numpad0",
+      "scan": 98,
+      "group": "keypad",
+      "zh": "小键盘 0",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "kp_del",
+      "label": "Numpad .",
+      "code": "NumpadDecimal",
+      "scan": 99,
+      "aliases": ["kp_decimal"],
+      "group": "keypad",
+      "zh": "小键盘 .",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "scancode100",
+      "label": "ISO backslash",
+      "code": "IntlBackslash",
+      "scan": 100,
+      "group": "mainKeys"
+    },
+    {
+      "key": "app",
+      "label": "Menu",
+      "code": "ContextMenu",
+      "scan": 101,
+      "group": "modifierKeys",
+      "zh": "菜单"
+    },
+    {
+      "key": "scancode103",
+      "label": "Numpad =",
+      "code": "NumpadEqual",
+      "scan": 103,
+      "group": "keypad",
+      "zh": "小键盘 =",
+      "search": ["数字区", "小键盘", "Numpad"]
+    },
+    {
+      "key": "ctrl",
+      "label": "Ctrl",
+      "code": "ControlLeft",
+      "scan": 224,
+      "aliases": ["lctrl"],
+      "group": "commonKeys",
+      "rank": 1,
+      "cap": "L Ctrl",
+      "zh": "左 Ctrl"
+    },
+    {
+      "key": "shift",
+      "label": "Shift",
+      "code": "ShiftLeft",
+      "scan": 225,
+      "aliases": ["lshift"],
+      "group": "commonKeys",
+      "rank": 3,
+      "cap": "L Shift",
+      "zh": "左 Shift"
+    },
+    {
+      "key": "alt",
+      "label": "Alt",
+      "code": "AltLeft",
+      "scan": 226,
+      "aliases": ["lalt"],
+      "group": "modifierKeys",
+      "cap": "L Alt",
+      "zh": "左 Alt"
+    },
+    {
+      "key": "lwin",
+      "label": "Left Meta",
+      "code": "MetaLeft",
+      "scan": 227,
+      "group": "modifierKeys",
+      "cap": "L Meta",
+      "zh": "左 Meta"
+    },
+    {
+      "key": "rctrl",
+      "label": "Right Ctrl",
+      "code": "ControlRight",
+      "scan": 228,
+      "group": "commonKeys",
+      "rank": 2,
+      "cap": "R Ctrl",
+      "zh": "右 Ctrl"
+    },
+    {
+      "key": "rshift",
+      "label": "Right Shift",
+      "code": "ShiftRight",
+      "scan": 229,
+      "group": "commonKeys",
+      "rank": 4,
+      "cap": "R Shift",
+      "zh": "右 Shift"
+    },
+    {
+      "key": "ralt",
+      "label": "Right Alt",
+      "code": "AltRight",
+      "scan": 230,
+      "group": "modifierKeys",
+      "cap": "R Alt",
+      "zh": "右 Alt"
+    },
+    {
+      "key": "rwin",
+      "label": "Right Meta",
+      "code": "MetaRight",
+      "scan": 231,
+      "group": "modifierKeys",
+      "cap": "R Meta",
+      "zh": "右 Meta"
+    },
+    {
+      "key": "mouse1",
+      "label": "Mouse 1",
+      "group": "mouse",
+      "zh": "鼠标 1",
+      "button": 0,
+      "symbol": "1"
+    },
+    {
+      "key": "mouse2",
+      "label": "Mouse 2",
+      "group": "mouse",
+      "zh": "鼠标 2",
+      "button": 2,
+      "symbol": "2"
+    },
+    {
+      "key": "mouse3",
+      "label": "Mouse 3",
+      "group": "mouse",
+      "zh": "鼠标 3",
+      "button": 1,
+      "symbol": "3"
+    },
+    {
+      "key": "mouse4",
+      "label": "Mouse 4",
+      "group": "mouse",
+      "zh": "鼠标 4",
+      "button": 3,
+      "symbol": "4"
+    },
+    {
+      "key": "mouse5",
+      "label": "Mouse 5",
+      "group": "mouse",
+      "zh": "鼠标 5",
+      "button": 4,
+      "symbol": "5"
+    },
+    {
+      "key": "mwheelup",
+      "label": "Wheel ↑",
+      "group": "mouse",
+      "cap": "Wheel Up",
+      "zh": "滚轮 ↑",
+      "search": ["滚轮向上"],
+      "wheel": -1,
+      "symbol": "↑"
+    },
+    {
+      "key": "mwheeldown",
+      "label": "Wheel ↓",
+      "group": "mouse",
+      "cap": "Wheel Down",
+      "zh": "滚轮 ↓",
+      "search": ["滚轮向下"],
+      "wheel": 1,
+      "symbol": "↓"
+    }
+  ],
+  "layout": {
+    "tkl": [
+      {
+        "key": "escape",
+        "row": 1,
+        "column": 1
+      },
+      {
+        "key": "f1",
+        "row": 1,
+        "column": 9
+      },
+      {
+        "key": "f2",
+        "row": 1,
+        "column": 13
+      },
+      {
+        "key": "f3",
+        "row": 1,
+        "column": 17
+      },
+      {
+        "key": "f4",
+        "row": 1,
+        "column": 21
+      },
+      {
+        "key": "f5",
+        "row": 1,
+        "column": 27
+      },
+      {
+        "key": "f6",
+        "row": 1,
+        "column": 31
+      },
+      {
+        "key": "f7",
+        "row": 1,
+        "column": 35
+      },
+      {
+        "key": "f8",
+        "row": 1,
+        "column": 39
+      },
+      {
+        "key": "f9",
+        "row": 1,
+        "column": 45
+      },
+      {
+        "key": "f10",
+        "row": 1,
+        "column": 49
+      },
+      {
+        "key": "f11",
+        "row": 1,
+        "column": 53
+      },
+      {
+        "key": "f12",
+        "row": 1,
+        "column": 57
+      },
+      {
+        "key": "`",
+        "row": 2,
+        "column": 1
+      },
+      {
+        "key": "1",
+        "row": 2,
+        "column": 5
+      },
+      {
+        "key": "2",
+        "row": 2,
+        "column": 9
+      },
+      {
+        "key": "3",
+        "row": 2,
+        "column": 13
+      },
+      {
+        "key": "4",
+        "row": 2,
+        "column": 17
+      },
+      {
+        "key": "5",
+        "row": 2,
+        "column": 21
+      },
+      {
+        "key": "6",
+        "row": 2,
+        "column": 25
+      },
+      {
+        "key": "7",
+        "row": 2,
+        "column": 29
+      },
+      {
+        "key": "8",
+        "row": 2,
+        "column": 33
+      },
+      {
+        "key": "9",
+        "row": 2,
+        "column": 37
+      },
+      {
+        "key": "0",
+        "row": 2,
+        "column": 41
+      },
+      {
+        "key": "-",
+        "row": 2,
+        "column": 45
+      },
+      {
+        "key": "=",
+        "row": 2,
+        "column": 49
+      },
+      {
+        "key": "backspace",
+        "row": 2,
+        "column": 53,
+        "width": 8
+      },
+      {
+        "key": "tab",
+        "row": 3,
+        "column": 1,
+        "width": 6
+      },
+      {
+        "key": "q",
+        "row": 3,
+        "column": 7
+      },
+      {
+        "key": "w",
+        "row": 3,
+        "column": 11
+      },
+      {
+        "key": "e",
+        "row": 3,
+        "column": 15
+      },
+      {
+        "key": "r",
+        "row": 3,
+        "column": 19
+      },
+      {
+        "key": "t",
+        "row": 3,
+        "column": 23
+      },
+      {
+        "key": "y",
+        "row": 3,
+        "column": 27
+      },
+      {
+        "key": "u",
+        "row": 3,
+        "column": 31
+      },
+      {
+        "key": "i",
+        "row": 3,
+        "column": 35
+      },
+      {
+        "key": "o",
+        "row": 3,
+        "column": 39
+      },
+      {
+        "key": "p",
+        "row": 3,
+        "column": 43
+      },
+      {
+        "key": "[",
+        "row": 3,
+        "column": 47
+      },
+      {
+        "key": "]",
+        "row": 3,
+        "column": 51
+      },
+      {
+        "key": "\\",
+        "row": 3,
+        "column": 55,
+        "width": 6
+      },
+      {
+        "key": "capslock",
+        "row": 4,
+        "column": 1,
+        "width": 7
+      },
+      {
+        "key": "a",
+        "row": 4,
+        "column": 8
+      },
+      {
+        "key": "s",
+        "row": 4,
+        "column": 12
+      },
+      {
+        "key": "d",
+        "row": 4,
+        "column": 16
+      },
+      {
+        "key": "f",
+        "row": 4,
+        "column": 20
+      },
+      {
+        "key": "g",
+        "row": 4,
+        "column": 24
+      },
+      {
+        "key": "h",
+        "row": 4,
+        "column": 28
+      },
+      {
+        "key": "j",
+        "row": 4,
+        "column": 32
+      },
+      {
+        "key": "k",
+        "row": 4,
+        "column": 36
+      },
+      {
+        "key": "l",
+        "row": 4,
+        "column": 40
+      },
+      {
+        "key": "semicolon",
+        "row": 4,
+        "column": 44
+      },
+      {
+        "key": "'",
+        "row": 4,
+        "column": 48
+      },
+      {
+        "key": "enter",
+        "row": 4,
+        "column": 52,
+        "width": 9
+      },
+      {
+        "key": "shift",
+        "row": 5,
+        "column": 1,
+        "width": 9
+      },
+      {
+        "key": "z",
+        "row": 5,
+        "column": 10
+      },
+      {
+        "key": "x",
+        "row": 5,
+        "column": 14
+      },
+      {
+        "key": "c",
+        "row": 5,
+        "column": 18
+      },
+      {
+        "key": "v",
+        "row": 5,
+        "column": 22
+      },
+      {
+        "key": "b",
+        "row": 5,
+        "column": 26
+      },
+      {
+        "key": "n",
+        "row": 5,
+        "column": 30
+      },
+      {
+        "key": "m",
+        "row": 5,
+        "column": 34
+      },
+      {
+        "key": ",",
+        "row": 5,
+        "column": 38
+      },
+      {
+        "key": ".",
+        "row": 5,
+        "column": 42
+      },
+      {
+        "key": "/",
+        "row": 5,
+        "column": 46
+      },
+      {
+        "key": "rshift",
+        "row": 5,
+        "column": 50,
+        "width": 11
+      },
+      {
+        "key": "ctrl",
+        "row": 6,
+        "column": 1,
+        "width": 5
+      },
+      {
+        "key": "lwin",
+        "row": 6,
+        "column": 6,
+        "width": 5
+      },
+      {
+        "key": "alt",
+        "row": 6,
+        "column": 11,
+        "width": 5
+      },
+      {
+        "key": "space",
+        "row": 6,
+        "column": 16,
+        "width": 25
+      },
+      {
+        "key": "ralt",
+        "row": 6,
+        "column": 41,
+        "width": 5
+      },
+      {
+        "key": "rwin",
+        "row": 6,
+        "column": 46,
+        "width": 5
+      },
+      {
+        "key": "app",
+        "row": 6,
+        "column": 51,
+        "width": 5
+      },
+      {
+        "key": "rctrl",
+        "row": 6,
+        "column": 56,
+        "width": 5
+      },
+      {
+        "key": "printscreen",
+        "row": 1,
+        "column": 63
+      },
+      {
+        "key": "scrolllock",
+        "row": 1,
+        "column": 67
+      },
+      {
+        "key": "pause",
+        "row": 1,
+        "column": 71
+      },
+      {
+        "key": "ins",
+        "row": 2,
+        "column": 63
+      },
+      {
+        "key": "home",
+        "row": 2,
+        "column": 67
+      },
+      {
+        "key": "pgup",
+        "row": 2,
+        "column": 71
+      },
+      {
+        "key": "del",
+        "row": 3,
+        "column": 63
+      },
+      {
+        "key": "end",
+        "row": 3,
+        "column": 67
+      },
+      {
+        "key": "pgdn",
+        "row": 3,
+        "column": 71
+      },
+      {
+        "key": "uparrow",
+        "row": 5,
+        "column": 67
+      },
+      {
+        "key": "leftarrow",
+        "row": 6,
+        "column": 63
+      },
+      {
+        "key": "downarrow",
+        "row": 6,
+        "column": 67
+      },
+      {
+        "key": "rightarrow",
+        "row": 6,
+        "column": 71
+      }
+    ],
+    "keypad": [
+      {
+        "key": "numlock",
+        "row": 2,
+        "column": 1
+      },
+      {
+        "key": "kp_divide",
+        "row": 2,
+        "column": 5,
+        "short": "/"
+      },
+      {
+        "key": "kp_multiply",
+        "row": 2,
+        "column": 9,
+        "short": "*"
+      },
+      {
+        "key": "kp_minus",
+        "row": 2,
+        "column": 13,
+        "short": "−"
+      },
+      {
+        "key": "kp_7",
+        "row": 3,
+        "column": 1,
+        "short": "7"
+      },
+      {
+        "key": "kp_8",
+        "row": 3,
+        "column": 5,
+        "short": "8"
+      },
+      {
+        "key": "kp_9",
+        "row": 3,
+        "column": 9,
+        "short": "9"
+      },
+      {
+        "key": "kp_plus",
+        "row": 3,
+        "column": 13,
+        "height": 2,
+        "short": "+"
+      },
+      {
+        "key": "kp_4",
+        "row": 4,
+        "column": 1,
+        "short": "4"
+      },
+      {
+        "key": "kp_5",
+        "row": 4,
+        "column": 5,
+        "short": "5"
+      },
+      {
+        "key": "kp_6",
+        "row": 4,
+        "column": 9,
+        "short": "6"
+      },
+      {
+        "key": "kp_1",
+        "row": 5,
+        "column": 1,
+        "short": "1"
+      },
+      {
+        "key": "kp_2",
+        "row": 5,
+        "column": 5,
+        "short": "2"
+      },
+      {
+        "key": "kp_3",
+        "row": 5,
+        "column": 9,
+        "short": "3"
+      },
+      {
+        "key": "kp_enter",
+        "row": 5,
+        "column": 13,
+        "height": 2,
+        "short": "Enter"
+      },
+      {
+        "key": "kp_0",
+        "row": 6,
+        "column": 1,
+        "width": 8,
+        "short": "0"
+      },
+      {
+        "key": "kp_del",
+        "row": 6,
+        "column": 9,
+        "short": "."
+      }
+    ]
+  }
+}

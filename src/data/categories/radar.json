@@ -1,0 +1,183 @@
+{
+  "label": {
+    "en": "Radar",
+    "zh": "雷达"
+  },
+  "desc": {
+    "en": "Set map scale, interface size, orientation, and visibility.",
+    "zh": "设置雷达缩放、界面尺寸、方向和显示行为。"
+  },
+  "heading": "Radar",
+  "sections": {
+    "map-visibility-and-orientation": {
+      "label": {
+        "en": "Map visibility and orientation",
+        "zh": "地图显示和方向"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "cl_radar_scale",
+      "label": {
+        "en": "Map zoom",
+        "zh": "地图缩放"
+      },
+      "type": "range",
+      "defaultValue": "0.7",
+      "min": 0.25,
+      "max": 1,
+      "step": 0.01,
+      "section": "map-visibility-and-orientation",
+      "core": true,
+      "preview": "zoom"
+    },
+    {
+      "name": "cl_hud_radar_scale",
+      "label": {
+        "en": "Radar HUD size",
+        "zh": "雷达界面尺寸"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.8,
+      "max": 1.3,
+      "step": 0.01,
+      "section": "map-visibility-and-orientation",
+      "core": true,
+      "preview": "size"
+    },
+    {
+      "name": "cl_radar_icon_scale_min",
+      "label": {
+        "en": "Minimum icon scale",
+        "zh": "最小图标大小"
+      },
+      "type": "range",
+      "defaultValue": "0.6",
+      "min": 0.4,
+      "max": 1.25,
+      "step": 0.01,
+      "section": "map-visibility-and-orientation",
+      "preview": "icon"
+    },
+    {
+      "name": "cl_radar_rotate",
+      "label": {
+        "en": "Rotate with player",
+        "zh": "随玩家旋转"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "map-visibility-and-orientation",
+      "core": true,
+      "preview": "rotate"
+    },
+    {
+      "name": "cl_radar_always_centered",
+      "label": {
+        "en": "Always center on player",
+        "zh": "始终以玩家为中心"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "map-visibility-and-orientation",
+      "core": true,
+      "preview": "centered"
+    },
+    {
+      "name": "cl_radar_square_always",
+      "label": {
+        "en": "Always show square radar",
+        "zh": "始终显示方形雷达"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "map-visibility-and-orientation",
+      "preview": "square"
+    },
+    {
+      "name": "cl_radar_square_with_scoreboard",
+      "label": {
+        "en": "Square radar with scoreboard",
+        "zh": "显示计分板时切换方形雷达"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "map-visibility-and-orientation",
+      "preview": "squareScoreboard"
+    },
+    {
+      "name": "cl_hud_radar_background_alpha",
+      "label": {
+        "en": "Background opacity",
+        "zh": "雷达背景透明度"
+      },
+      "type": "range",
+      "defaultValue": "0.627",
+      "min": 0,
+      "max": 1,
+      "step": 0.001,
+      "section": "map-visibility-and-orientation",
+      "preview": "backgroundAlpha"
+    },
+    {
+      "name": "cl_hud_radar_blur_background",
+      "label": {
+        "en": "Blur background",
+        "zh": "模糊雷达背景"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "map-visibility-and-orientation",
+      "preview": "blur"
+    },
+    {
+      "name": "cl_radar_scale_alternate",
+      "label": {
+        "en": "Alternate map zoom",
+        "zh": "备用地图缩放"
+      },
+      "type": "range",
+      "defaultValue": "1",
+      "min": 0.25,
+      "max": 1,
+      "step": 0.01,
+      "section": "map-visibility-and-orientation",
+      "preview": "alternateZoom"
+    },
+    {
+      "name": "cl_radar_scale_dynamic",
+      "label": {
+        "en": "Dynamic map zoom",
+        "zh": "动态地图缩放"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "map-visibility-and-orientation",
+      "preview": "dynamicZoom"
+    },
+    {
+      "name": "cl_radar_square_when_spectating",
+      "label": {
+        "en": "Square radar while spectating",
+        "zh": "观战时显示方形雷达"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "map-visibility-and-orientation",
+      "preview": "squareSpectating"
+    },
+    {
+      "name": "cl_radar_show_all_players_when_spectating",
+      "label": {
+        "en": "Show all players while spectating",
+        "zh": "观战时显示所有玩家"
+      },
+      "type": "boolean",
+      "defaultValue": "true",
+      "section": "map-visibility-and-orientation",
+      "preview": "showPlayers"
+    }
+  ]
+}

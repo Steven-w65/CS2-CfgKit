@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+public/licenses/cs2opendev.txt -text
+public/data/console-snapshot.json text eol=lf
+src/data/generated/console-index.json text eol=lf
+src/data/generated/console-meta.json text eol=lf
+src/data/generated/console-curated.json text eol=lf

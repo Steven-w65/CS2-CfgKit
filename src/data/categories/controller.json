@@ -1,0 +1,325 @@
+{
+  "label": {
+    "en": "Controller",
+    "zh": "手柄设置"
+  },
+  "desc": {
+    "en": "Adjust controller sensitivity, deadzones, and input behavior.",
+    "zh": "调整手柄灵敏度、死区和输入行为。"
+  },
+  "heading": "Controller",
+  "sections": {
+    "controller-input": {
+      "label": {
+        "en": "Controller input",
+        "zh": "基础输入"
+      }
+    },
+    "advanced-axes": {
+      "label": {
+        "en": "Advanced axes",
+        "zh": "高级轴参数"
+      },
+      "collapsed": true,
+      "exportGroup": true
+    },
+    "view-sensitivity": {
+      "label": {
+        "en": "View sensitivity",
+        "zh": "视角灵敏度"
+      }
+    },
+    "movement": {
+      "label": {
+        "en": "Movement",
+        "zh": "移动行为"
+      }
+    }
+  },
+  "parameters": [
+    {
+      "name": "cl_joystick_enabled",
+      "label": {
+        "en": "Enable controller input",
+        "zh": "启用手柄输入"
+      },
+      "type": "boolean",
+      "defaultValue": "0",
+      "section": "controller-input",
+      "inactiveNotice": {
+        "en": "Controller input is off. Saved controller values are still available here.",
+        "zh": "手柄输入已关闭，仍可在此查看和编辑已保存的手柄参数。"
+      }
+    },
+    {
+      "name": "panorama_joystick_enabled",
+      "label": {
+        "en": "Enable controller in menus",
+        "zh": "在菜单中启用手柄"
+      },
+      "type": "boolean",
+      "defaultValue": "0",
+      "section": "controller-input"
+    },
+    {
+      "name": "joystick",
+      "label": {
+        "en": "Enable engine joystick",
+        "zh": "启用引擎摇杆支持"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_yaw_sensitivity",
+      "label": {
+        "en": "Horizontal look sensitivity",
+        "zh": "水平视角灵敏度"
+      },
+      "type": "number",
+      "defaultValue": "3",
+      "section": "view-sensitivity"
+    },
+    {
+      "name": "joy_pitch_sensitivity",
+      "label": {
+        "en": "Vertical look sensitivity",
+        "zh": "垂直视角灵敏度"
+      },
+      "type": "number",
+      "defaultValue": "3",
+      "section": "view-sensitivity"
+    },
+    {
+      "name": "joy_movement_stick",
+      "label": {
+        "en": "Use right stick for movement",
+        "zh": "使用右摇杆移动"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "movement"
+    },
+    {
+      "name": "joy_response_look",
+      "label": {
+        "en": "Look response curve",
+        "zh": "视角响应曲线"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "controller-input"
+    },
+    {
+      "name": "joy_response_move",
+      "label": {
+        "en": "Movement response curve",
+        "zh": "移动响应曲线"
+      },
+      "type": "number",
+      "defaultValue": "9",
+      "section": "movement"
+    },
+    {
+      "name": "joy_axisbutton_threshold",
+      "label": {
+        "en": "Axis button threshold",
+        "zh": "轴按键阈值"
+      },
+      "type": "number",
+      "defaultValue": "0.3",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advanced",
+      "label": {
+        "en": "Advanced joystick axes",
+        "zh": "高级摇杆轴"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisx_deadzone",
+      "label": {
+        "en": "X axis dead zone",
+        "zh": "X 轴死区"
+      },
+      "type": "number",
+      "defaultValue": "0.15",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advaxisx",
+      "label": {
+        "en": "X axis mapping",
+        "zh": "X 轴映射"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisx_relative",
+      "label": {
+        "en": "X axis relative input",
+        "zh": "X 轴相对输入"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisy_deadzone",
+      "label": {
+        "en": "Y axis dead zone",
+        "zh": "Y 轴死区"
+      },
+      "type": "number",
+      "defaultValue": "0.15",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advaxisy",
+      "label": {
+        "en": "Y axis mapping",
+        "zh": "Y 轴映射"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisy_relative",
+      "label": {
+        "en": "Y axis relative input",
+        "zh": "Y 轴相对输入"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisz_deadzone",
+      "label": {
+        "en": "Z axis dead zone",
+        "zh": "Z 轴死区"
+      },
+      "type": "number",
+      "defaultValue": "0.15",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advaxisz",
+      "label": {
+        "en": "Z axis mapping",
+        "zh": "Z 轴映射"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisz_relative",
+      "label": {
+        "en": "Z axis relative input",
+        "zh": "Z 轴相对输入"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisr_deadzone",
+      "label": {
+        "en": "R axis dead zone",
+        "zh": "R 轴死区"
+      },
+      "type": "number",
+      "defaultValue": "0.15",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advaxisr",
+      "label": {
+        "en": "R axis mapping",
+        "zh": "R 轴映射"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisr_relative",
+      "label": {
+        "en": "R axis relative input",
+        "zh": "R 轴相对输入"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisu_deadzone",
+      "label": {
+        "en": "U axis dead zone",
+        "zh": "U 轴死区"
+      },
+      "type": "number",
+      "defaultValue": "0.15",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advaxisu",
+      "label": {
+        "en": "U axis mapping",
+        "zh": "U 轴映射"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisu_relative",
+      "label": {
+        "en": "U axis relative input",
+        "zh": "U 轴相对输入"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisv_deadzone",
+      "label": {
+        "en": "V axis dead zone",
+        "zh": "V 轴死区"
+      },
+      "type": "number",
+      "defaultValue": "0.15",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_advaxisv",
+      "label": {
+        "en": "V axis mapping",
+        "zh": "V 轴映射"
+      },
+      "type": "number",
+      "defaultValue": "0",
+      "section": "advanced-axes"
+    },
+    {
+      "name": "joy_axisv_relative",
+      "label": {
+        "en": "V axis relative input",
+        "zh": "V 轴相对输入"
+      },
+      "type": "boolean",
+      "defaultValue": "false",
+      "section": "advanced-axes"
+    }
+  ]
+}
